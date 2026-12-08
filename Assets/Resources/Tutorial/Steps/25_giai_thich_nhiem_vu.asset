@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ca61613b87e5c4e9b45976596bb773, type: 3}
+  m_Name: 25_giai_thich_nhiem_vu
+  m_EditorClassIdentifier: 
+  id: giai_thich_nhiem_vu
+  text: "L\xE0m xong nhi\u1EC7m v\u1EE5 \u0111\u1EC3 nh\u1EADn x\u1EBBng. Gom \u0111\u1EE7
+    x\u1EBBng s\u1EBD \u0111\u1ED5i \u0111\u01B0\u1EE3c c\xF4ng tr\xECnh v\xE0ng
+    qu\xFD hi\u1EBFm! Nhi\u1EC7m v\u1EE5 l\xE0m m\u1EDBi l\xFAc 0 gi\u1EDD m\u1ED7i
+    ng\xE0y."
+  dialog: 0
+  target: 0
+  param: 
+  amount: 0
+  done: 0
+  blockInput: 1
+  noDim: 0
+  action: 0
+  skip: 0
+  skipId: 
+  needs: 5
+  rewindTo: mo_nhiem_vu
+  checkpoint: 0

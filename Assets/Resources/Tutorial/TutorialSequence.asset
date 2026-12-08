@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3549bacf9869e648b4b4863efc3a984, type: 3}
+  m_Name: TutorialSequence
+  m_EditorClassIdentifier: 
+  version: 3
+  guideName: "Tr\u01B0\u1EDFng th\xF4n"
+  guideSprite: {fileID: 21300000, guid: f4a2a1a487f4dac44a94293ab3cee522, type: 3}
+  pointerSprite: {fileID: 0}
+  steps:
+  - {fileID: 11400000, guid: 05194f63665fb2646988178d83a30b3d, type: 2}
+  - {fileID: 11400000, guid: 0d85619a99f3aa74e93f754808edd3e2, type: 2}
+  - {fileID: 11400000, guid: f2a3e8439ae34714ca429c1f6ce218b6, type: 2}
+  - {fileID: 11400000, guid: 781684c88c1ae3f46bae7cf05ce9d7e3, type: 2}
+  - {fileID: 11400000, guid: cb8f8fd4932f4c7478f3d32a614547ab, type: 2}
+  - {fileID: 11400000, guid: b80e277d897674e429ba055f6b0fffb0, type: 2}
+  - {fileID: 11400000, guid: b68d2ef4d19218f4782473fa394eac57, type: 2}
+  - {fileID: 11400000, guid: c8ea3f7721c6cc94db8bce812a2b0755, type: 2}
+  - {fileID: 11400000, guid: 26e1cacc7ad0c8b4da6f0ab23bf61bae, type: 2}
+  - {fileID: 11400000, guid: a6ef43879e21aaa449ddd97a13c48162, type: 2}
+  - {fileID: 11400000, guid: a7792f8160ed53c47afde626dec3148a, type: 2}
+  - {fileID: 11400000, guid: 836ed0038ef45624e95c841fc589b093, type: 2}
+  - {fileID: 11400000, guid: 19cb974ac94ab674ca3f583772bddcfb, type: 2}
+  - {fileID: 11400000, guid: fb96bd831f8656148a136889dfd915c2, type: 2}
+  - {fileID: 11400000, guid: 624c2025d74a7c84f89c6116c046c65b, type: 2}
+  - {fileID: 11400000, guid: e0c71aa4bd126084cb04998e8d001070, type: 2}
+  - {fileID: 11400000, guid: 0b7844a2647c7c446911a8fed8b637a2, type: 2}
+  - {fileID: 11400000, guid: 2b73e45aa3781714da82feff2e20d663, type: 2}
+  - {fileID: 11400000, guid: 8a99e798b377f434eb72e9fc94ba5cd6, type: 2}
+  - {fileID: 11400000, guid: c4bdf5ed36c2dcb4ebf9c66f7d59cdfc, type: 2}
+  - {fileID: 11400000, guid: a2189a6c3e18eea43a413daf5207ae67, type: 2}
+  - {fileID: 11400000, guid: 22134d35461cd2d45a60705d6c75fbc1, type: 2}
+  - {fileID: 11400000, guid: 8709d497b3eef444191d03cf27a2e006, type: 2}
+  - {fileID: 11400000, guid: 293a5b2898b34f24e8a445dff49842ad, type: 2}
+  - {fileID: 11400000, guid: 0eef2c8c95020a8428c621f6f4caa639, type: 2}
+  - {fileID: 11400000, guid: ab66a15a2ba163945b124db281c7cfeb, type: 2}
+  - {fileID: 11400000, guid: 95a5624fe0d889d4db65807ab795312d, type: 2}
+  - {fileID: 11400000, guid: 999295eb732c7d145bf0fea5bc2d94a7, type: 2}
+  - {fileID: 11400000, guid: d716a69396567a941b6d6516fe5cf342, type: 2}
+  - {fileID: 11400000, guid: 14343fe8a1936e94e98197f7bd2b3085, type: 2}
+  tips:
+  - {fileID: 11400000, guid: c26cbeea3027b2447ac360b7bf9e904d, type: 2}
+  - {fileID: 11400000, guid: 2d676f5138df29f48b9578f19693d4ce, type: 2}
+  - {fileID: 11400000, guid: 356c917c6a92b924894bffac73659e40, type: 2}
+  - {fileID: 11400000, guid: 585bae13f1f837f4c8b514cb6086d803, type: 2}
+  - {fileID: 11400000, guid: 5c7689429f279e746baa431e0302e6a4, type: 2}
+  - {fileID: 11400000, guid: bd396ee1150957140ac763a60794a0d5, type: 2}
+  - {fileID: 11400000, guid: 46a4547658256804babe824984089319, type: 2}
+  - {fileID: 11400000, guid: 4585a41aaff415744870bd9dfaf30d05, type: 2}
+  tipGapSeconds: 25
+  rewardGold: 20
+  rewardCoins: 50000

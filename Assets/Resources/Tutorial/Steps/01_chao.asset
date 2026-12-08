@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ca61613b87e5c4e9b45976596bb773, type: 3}
+  m_Name: 01_chao
+  m_EditorClassIdentifier: 
+  id: chao
+  text: "Ch\xE0o m\u1EEBng b\u1EA1n v\u1EC1 L\xE0ng C\u1ED5! T\xF4i l\xE0 Tr\u01B0\u1EDFng
+    th\xF4n. L\xE0ng m\xECnh c\xF2n v\u1EAFng v\u1EBB l\u1EAFm, b\u1EA1n c\xF9ng
+    t\xF4i d\u1EF1ng l\u1EA1i l\xE0ng nh\xE9!"
+  dialog: 0
+  target: 0
+  param: 
+  amount: 0
+  done: 0
+  blockInput: 1
+  noDim: 0
+  action: 0
+  skip: 0
+  skipId: 
+  needs: 0
+  rewindTo: 
+  checkpoint: 1

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: meo_mo_dat
+  m_EditorClassIdentifier: Assembly-CSharp:LangCo.Tutorial:TutorialTip
+  id: meo_mo_dat
+  text: "\u0110\u1EA5t ch\u1EADt r\u1ED3i? Ch\u1EA1m v\xE0o c\u1ED9t bi\u1EC3n \u1EDF
+    khu \u0111\u1EA5t b\xEAn c\u1EA1nh \u0111\u1EC3 mua th\xEAm \u0111\u1EA5t m\xE0
+    x\xE2y."
+  trigger: 0
+  param: 
+  amount: 3
+  target: 0
+  dialog: 0

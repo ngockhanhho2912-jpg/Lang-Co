@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: 3fc8d16d0971a094ab42123cc99bb452
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8781288193005541944
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_0"
+  - first:
+      213: 9157268391768058179
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_1"
+  - first:
+      213: -4749733623388317620
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_2"
+  - first:
+      213: -281122481942323963
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_3"
+  - first:
+      213: 4939501415967250201
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_4"
+  - first:
+      213: -9084915461616151586
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_5"
+  - first:
+      213: 7988628747819097558
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_6"
+  - first:
+      213: 5716859678507158232
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_7"
+  - first:
+      213: 5147300898229516521
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_8"
+  - first:
+      213: 4100999324878623411
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_9"
+  - first:
+      213: -7149031716144276435
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_10"
+  - first:
+      213: -2557659901914448464
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_11"
+  - first:
+      213: -3636401763863436170
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_12"
+  - first:
+      213: -6907044695985327577
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_13"
+  - first:
+      213: 577356216161354110
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_14"
+  - first:
+      213: -631918672143266694
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_15"
+  - first:
+      213: 7817670177063981057
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_16"
+  - first:
+      213: -1470628555367476568
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_17"
+  - first:
+      213: -4048942383153232321
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_18"
+  - first:
+      213: 6430175332302549603
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_19"
+  - first:
+      213: 6153958130115007067
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_20"
+  - first:
+      213: -7228604036951070700
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_21"
+  - first:
+      213: -1203620127728249910
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_22"
+  - first:
+      213: -6291212469579010250
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_23"
+  - first:
+      213: -7629322109041490557
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_24"
+  - first:
+      213: -4572086444020354747
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_25"
+  - first:
+      213: -4129898635602873065
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_26"
+  - first:
+      213: 125481289778369300
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_27"
+  - first:
+      213: 5917599406184915969
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_28"
+  - first:
+      213: 2592148490046266249
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_29"
+  - first:
+      213: 1545623059532238218
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_30"
+  - first:
+      213: -205016901003364519
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_31"
+  - first:
+      213: -983306387751555482
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_32"
+  - first:
+      213: 2383467792283470646
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_33"
+  - first:
+      213: 6358700427409125696
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_34"
+  - first:
+      213: -5815885511618230007
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_35"
+  - first:
+      213: 2132289404432825135
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_36"
+  - first:
+      213: 6368235908690189795
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_37"
+  - first:
+      213: -8603683101622901900
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_38"
+  - first:
+      213: 7931278319282039237
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_39"
+  - first:
+      213: 565245481605637318
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_40"
+  - first:
+      213: -1597886055983784567
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_41"
+  - first:
+      213: 5285300960554599957
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_42"
+  - first:
+      213: 3309989334430023800
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_43"
+  - first:
+      213: 5028713381489263717
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_44"
+  - first:
+      213: 7148148768507574577
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_45"
+  - first:
+      213: 1327576264948363576
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_46"
+  - first:
+      213: -9187883811561537429
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_47"
+  - first:
+      213: 2317614882758859367
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_48"
+  - first:
+      213: 285848220770136143
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_49"
+  - first:
+      213: -4352773551369892389
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_50"
+  - first:
+      213: -541604316003902829
+    second: "NotEnoughGold \u2014 Kh\xF4ng badge_51"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c5a299e9e8922680800000000000000
+      internalID: -8781288193005541944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_1"
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 89
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3496f34c517251f70800000000000000
+      internalID: 9157268391768058179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_2"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 90
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48d5384f6e851eb0800000000000000
+      internalID: -4749733623388317620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_3"
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d93759790491cf0800000000000000
+      internalID: -281122481942323963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_4"
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91754420e52ac8440800000000000000
+      internalID: 4939501415967250201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_5"
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed35ae78585ebe180800000000000000
+      internalID: -9084915461616151586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_6"
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd1b34458f4dde60800000000000000
+      internalID: 7988628747819097558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_7"
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 82
+        width: 30
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da4c20a69d565f40800000000000000
+      internalID: 5716859678507158232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_8"
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 90
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8f40735e2ee6740800000000000000
+      internalID: 5147300898229516521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_9"
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2d18f682da9e830800000000000000
+      internalID: 4100999324878623411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_10"
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 89
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c1837088989cc90800000000000000
+      internalID: -7149031716144276435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_11"
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 90
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdf02acedd518cd0800000000000000
+      internalID: -2557659901914448464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_12"
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674e05cbcd7e88dc0800000000000000
+      internalID: -3636401763863436170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_13"
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7227c00b17f3520a0800000000000000
+      internalID: -6907044695985327577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_14"
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 89
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71492d6b6e230800800000000000000
+      internalID: 577356216161354110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_15"
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 75
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cc6f3d059fa37f0800000000000000
+      internalID: -631918672143266694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_16"
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 90
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10050133b91fd7c60800000000000000
+      internalID: 7817670177063981057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_17"
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 89
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a296c0ee17479be0800000000000000
+      internalID: -1470628555367476568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_18"
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36c020da544fc7c0800000000000000
+      internalID: -4048942383153232321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_19"
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 90
+        width: 17
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3627f5d65629c3950800000000000000
+      internalID: 6430175332302549603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_20"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 89
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52d1247050476550800000000000000
+      internalID: 6153958130115007067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_21"
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 90
+        width: 45
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418a39b5de6deab90800000000000000
+      internalID: -7228604036951070700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_22"
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 90
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac35f32fed1eb4fe0800000000000000
+      internalID: -1203620127728249910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_23"
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f2c38579f11b8a0800000000000000
+      internalID: -6291212469579010250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_24"
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 133
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3854c85b6f33f1690800000000000000
+      internalID: -7629322109041490557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_25"
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541b9c56a9fac80c0800000000000000
+      internalID: -4572086444020354747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_26"
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 75
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71535827217afa6c0800000000000000
+      internalID: -4129898635602873065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_27"
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 89
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4139237719ccdb100800000000000000
+      internalID: 125481289778369300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_28"
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104e6b0ae498f1250800000000000000
+      internalID: 5917599406184915969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_29"
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 89
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98bd542615929f320800000000000000
+      internalID: 2592148490046266249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_30"
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 75
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d421ccbf7237510800000000000000
+      internalID: 1545623059532238218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_31"
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9573ebaf632a72df0800000000000000
+      internalID: -205016901003364519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_32"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 89
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e22b4dc089a52f0800000000000000
+      internalID: -983306387751555482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_33"
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 105
+        width: 60
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b04a43457c31120800000000000000
+      internalID: 2383467792283470646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_34"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 16
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04178d05954ae3850800000000000000
+      internalID: 6358700427409125696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_35"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 43
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90987a9e0f2d94fa0800000000000000
+      internalID: -5815885511618230007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_36"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 16
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b3c8d7ae9679d10800000000000000
+      internalID: 2132289404432825135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_37"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 16
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ed9d5f81d4806850800000000000000
+      internalID: 6368235908690189795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_38"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 16
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4736cb7adc3999880800000000000000
+      internalID: -8603683101622901900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_39"
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c920931c9f811e60800000000000000
+      internalID: 7931278319282039237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_40"
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 16
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4affd45c728d700800000000000000
+      internalID: 565245481605637318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_41"
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d5989191b23d9e0800000000000000
+      internalID: -1597886055983784567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_42"
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 16
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51643ec8839295940800000000000000
+      internalID: 5285300960554599957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_43"
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870880933c17fed20800000000000000
+      internalID: 3309989334430023800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_44"
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 16
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564cbec5d2499c540800000000000000
+      internalID: 5028713381489263717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_45"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1393a84be63533360800000000000000
+      internalID: 7148148768507574577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_46"
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 16
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831bc74449f7c6210800000000000000
+      internalID: 1327576264948363576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_47"
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6000565a541e7080800000000000000
+      internalID: -9187883811561537429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_48"
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 16
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a1005e472d92020800000000000000
+      internalID: 2317614882758859367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_49"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f407eaa317987f300800000000000000
+      internalID: 285848220770136143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_50"
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddc1ea5487d793c0800000000000000
+      internalID: -4352773551369892389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 Kh\xF4ng badge_51"
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ad4cf7eb5db78f0800000000000000
+      internalID: -541604316003902829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "NotEnoughGold \u2014 Kh\xF4ng badge_0": -8781288193005541944
+      "NotEnoughGold \u2014 Kh\xF4ng badge_1": 9157268391768058179
+      "NotEnoughGold \u2014 Kh\xF4ng badge_10": -7149031716144276435
+      "NotEnoughGold \u2014 Kh\xF4ng badge_11": -2557659901914448464
+      "NotEnoughGold \u2014 Kh\xF4ng badge_12": -3636401763863436170
+      "NotEnoughGold \u2014 Kh\xF4ng badge_13": -6907044695985327577
+      "NotEnoughGold \u2014 Kh\xF4ng badge_14": 577356216161354110
+      "NotEnoughGold \u2014 Kh\xF4ng badge_15": -631918672143266694
+      "NotEnoughGold \u2014 Kh\xF4ng badge_16": 7817670177063981057
+      "NotEnoughGold \u2014 Kh\xF4ng badge_17": -1470628555367476568
+      "NotEnoughGold \u2014 Kh\xF4ng badge_18": -4048942383153232321
+      "NotEnoughGold \u2014 Kh\xF4ng badge_19": 6430175332302549603
+      "NotEnoughGold \u2014 Kh\xF4ng badge_2": -4749733623388317620
+      "NotEnoughGold \u2014 Kh\xF4ng badge_20": 6153958130115007067
+      "NotEnoughGold \u2014 Kh\xF4ng badge_21": -7228604036951070700
+      "NotEnoughGold \u2014 Kh\xF4ng badge_22": -1203620127728249910
+      "NotEnoughGold \u2014 Kh\xF4ng badge_23": -6291212469579010250
+      "NotEnoughGold \u2014 Kh\xF4ng badge_24": -7629322109041490557
+      "NotEnoughGold \u2014 Kh\xF4ng badge_25": -4572086444020354747
+      "NotEnoughGold \u2014 Kh\xF4ng badge_26": -4129898635602873065
+      "NotEnoughGold \u2014 Kh\xF4ng badge_27": 125481289778369300
+      "NotEnoughGold \u2014 Kh\xF4ng badge_28": 5917599406184915969
+      "NotEnoughGold \u2014 Kh\xF4ng badge_29": 2592148490046266249
+      "NotEnoughGold \u2014 Kh\xF4ng badge_3": -281122481942323963
+      "NotEnoughGold \u2014 Kh\xF4ng badge_30": 1545623059532238218
+      "NotEnoughGold \u2014 Kh\xF4ng badge_31": -205016901003364519
+      "NotEnoughGold \u2014 Kh\xF4ng badge_32": -983306387751555482
+      "NotEnoughGold \u2014 Kh\xF4ng badge_33": 2383467792283470646
+      "NotEnoughGold \u2014 Kh\xF4ng badge_34": 6358700427409125696
+      "NotEnoughGold \u2014 Kh\xF4ng badge_35": -5815885511618230007
+      "NotEnoughGold \u2014 Kh\xF4ng badge_36": 2132289404432825135
+      "NotEnoughGold \u2014 Kh\xF4ng badge_37": 6368235908690189795
+      "NotEnoughGold \u2014 Kh\xF4ng badge_38": -8603683101622901900
+      "NotEnoughGold \u2014 Kh\xF4ng badge_39": 7931278319282039237
+      "NotEnoughGold \u2014 Kh\xF4ng badge_4": 4939501415967250201
+      "NotEnoughGold \u2014 Kh\xF4ng badge_40": 565245481605637318
+      "NotEnoughGold \u2014 Kh\xF4ng badge_41": -1597886055983784567
+      "NotEnoughGold \u2014 Kh\xF4ng badge_42": 5285300960554599957
+      "NotEnoughGold \u2014 Kh\xF4ng badge_43": 3309989334430023800
+      "NotEnoughGold \u2014 Kh\xF4ng badge_44": 5028713381489263717
+      "NotEnoughGold \u2014 Kh\xF4ng badge_45": 7148148768507574577
+      "NotEnoughGold \u2014 Kh\xF4ng badge_46": 1327576264948363576
+      "NotEnoughGold \u2014 Kh\xF4ng badge_47": -9187883811561537429
+      "NotEnoughGold \u2014 Kh\xF4ng badge_48": 2317614882758859367
+      "NotEnoughGold \u2014 Kh\xF4ng badge_49": 285848220770136143
+      "NotEnoughGold \u2014 Kh\xF4ng badge_5": -9084915461616151586
+      "NotEnoughGold \u2014 Kh\xF4ng badge_50": -4352773551369892389
+      "NotEnoughGold \u2014 Kh\xF4ng badge_51": -541604316003902829
+      "NotEnoughGold \u2014 Kh\xF4ng badge_6": 7988628747819097558
+      "NotEnoughGold \u2014 Kh\xF4ng badge_7": 5716859678507158232
+      "NotEnoughGold \u2014 Kh\xF4ng badge_8": 5147300898229516521
+      "NotEnoughGold \u2014 Kh\xF4ng badge_9": 4100999324878623411
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

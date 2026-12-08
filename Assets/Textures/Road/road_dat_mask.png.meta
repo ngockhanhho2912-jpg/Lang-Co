@@ -1,0 +1,1339 @@
+fileFormatVersion: 2
+guid: d35a8f6bc1b3327458296b07bbd0c1b3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8030197574420843483
+    second: road_dat_mask_0
+  - first:
+      213: 3569694201828971786
+    second: road_dat_mask_1
+  - first:
+      213: 1523376083920962794
+    second: road_dat_mask_2
+  - first:
+      213: -6430187297739923230
+    second: road_dat_mask_3
+  - first:
+      213: -7375872618000241200
+    second: road_dat_mask_4
+  - first:
+      213: -52197757274608314
+    second: road_dat_mask_5
+  - first:
+      213: -8938481618177231021
+    second: road_dat_mask_6
+  - first:
+      213: 3579860286155522984
+    second: road_dat_mask_7
+  - first:
+      213: 364160742356294854
+    second: road_dat_mask_8
+  - first:
+      213: 7006382318343948431
+    second: road_dat_mask_9
+  - first:
+      213: 3338876617319058491
+    second: road_dat_mask_10
+  - first:
+      213: 6564242352672377598
+    second: road_dat_mask_11
+  - first:
+      213: -3954023157244746535
+    second: road_dat_mask_12
+  - first:
+      213: 1797448994098388030
+    second: road_dat_mask_13
+  - first:
+      213: -4132127321315081072
+    second: road_dat_mask_14
+  - first:
+      213: 6146419315604887200
+    second: road_dat_mask_15
+  - first:
+      213: 9046411685035060648
+    second: road_dat_mask_16
+  - first:
+      213: 5281873362496444144
+    second: road_dat_mask_17
+  - first:
+      213: 8070017255743836068
+    second: road_dat_mask_18
+  - first:
+      213: -851481735165919045
+    second: road_dat_mask_19
+  - first:
+      213: 5592652054063387442
+    second: road_dat_mask_20
+  - first:
+      213: 444385304737636651
+    second: road_dat_mask_21
+  - first:
+      213: 4359226147448719586
+    second: road_dat_mask_22
+  - first:
+      213: 8635385794853383218
+    second: road_dat_mask_23
+  - first:
+      213: 7112100196476171971
+    second: road_dat_mask_24
+  - first:
+      213: 7387046037947000778
+    second: road_dat_mask_25
+  - first:
+      213: -6783167498306724655
+    second: road_dat_mask_26
+  - first:
+      213: -365637911676103680
+    second: road_dat_mask_27
+  - first:
+      213: 6900338225318598259
+    second: road_dat_mask_28
+  - first:
+      213: 2062468184904732532
+    second: road_dat_mask_29
+  - first:
+      213: 4827912860724888755
+    second: road_dat_mask_30
+  - first:
+      213: 6151106105607332439
+    second: road_dat_mask_31
+  - first:
+      213: 2191224635726231447
+    second: road_dat_mask_32
+  - first:
+      213: 401193171595684689
+    second: road_dat_mask_33
+  - first:
+      213: -3009813840439928447
+    second: road_dat_mask_34
+  - first:
+      213: -6620141226789393212
+    second: road_dat_mask_35
+  - first:
+      213: -6923155854026266084
+    second: road_dat_mask_36
+  - first:
+      213: 8462614353869169699
+    second: road_dat_mask_37
+  - first:
+      213: -6228540194886990098
+    second: road_dat_mask_38
+  - first:
+      213: -5514954524614200500
+    second: road_dat_mask_39
+  - first:
+      213: -536561187621748927
+    second: road_dat_mask_40
+  - first:
+      213: -7725702826811438164
+    second: road_dat_mask_41
+  - first:
+      213: -1746333436568901631
+    second: road_dat_mask_42
+  - first:
+      213: 8810463945487340673
+    second: road_dat_mask_43
+  - first:
+      213: 4977732843298382313
+    second: road_dat_mask_44
+  - first:
+      213: 3149417997821112436
+    second: road_dat_mask_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 2
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: road_dat_mask_0
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 436
+        width: 83
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbce8be52ef07f60800000000000000
+      internalID: 8030197574420843483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_1
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 428
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0599c8a6f91a8130800000000000000
+      internalID: 3569694201828971786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_2
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 443
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae44f652a7e142510800000000000000
+      internalID: 1523376083920962794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_3
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 435
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0abf6a8b263c6a0800000000000000
+      internalID: -6430187297739923230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_4
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 415
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dda097dee2a3a990800000000000000
+      internalID: -7375872618000241200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_5
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 384
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d23939a6e864ff0800000000000000
+      internalID: -52197757274608314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_6
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 398
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357ff2d835224f380800000000000000
+      internalID: -8938481618177231021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_7
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 361
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a304dd96f73ea130800000000000000
+      internalID: 3579860286155522984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_8
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 370
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc1a490442cd0500800000000000000
+      internalID: 364160742356294854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_9
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 374
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f88087dd89bab3160800000000000000
+      internalID: 7006382318343948431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_10
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 352
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c0924e792165e20800000000000000
+      internalID: 3338876617319058491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_11
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 357
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa8c9214afd81b50800000000000000
+      internalID: 6564242352672377598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_12
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 328
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d422c643ec7029c0800000000000000
+      internalID: -3954023157244746535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_13
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 330
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c1e1b3652d1f810800000000000000
+      internalID: 1797448994098388030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_14
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 311
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094045e181cb7a6c0800000000000000
+      internalID: -4132127321315081072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_15
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 248
+        width: 47
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a69a3b6dc77c4550800000000000000
+      internalID: 6146419315604887200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_16
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 231
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad25726f7f4b8d70800000000000000
+      internalID: 9046411685035060648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_17
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 277
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6d230b6dbfc4940800000000000000
+      internalID: 5281873362496444144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_18
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 257
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af42e3ffe57eff60800000000000000
+      internalID: 8070017255743836068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_19
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 293
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb0c3ba8fddee24f0800000000000000
+      internalID: -851481735165919045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_20
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 252
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2339eca79671d9d40800000000000000
+      internalID: 5592652054063387442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_21
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 217
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b216a488416ca2600800000000000000
+      internalID: 444385304737636651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_22
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 239
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8864eb5151f7c30800000000000000
+      internalID: 4359226147448719586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_23
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 118
+        width: 51
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ca0b0d0ad07d770800000000000000
+      internalID: 8635385794853383218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_24
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 196
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6b2f9727143b260800000000000000
+      internalID: 7112100196476171971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_25
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 170
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7a947bb3f048660800000000000000
+      internalID: 7387046037947000778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_26
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 182
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcd37b59195dd1a0800000000000000
+      internalID: -6783167498306724655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_27
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 96
+        width: 34
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004512ea14efceaf0800000000000000
+      internalID: -365637911676103680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_28
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 207
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3761a2e6e0de2cf50800000000000000
+      internalID: 6900338225318598259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_29
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 200
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f8ac103eb5f9c10800000000000000
+      internalID: 2062468184904732532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_30
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 189
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b40c0eda21300340800000000000000
+      internalID: 4827912860724888755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_31
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 158
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7522670c96e1d5550800000000000000
+      internalID: 6151106105607332439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_32
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 180
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797fb83523bc86e10800000000000000
+      internalID: 2191224635726231447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_33
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 64
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15be54f5013519500800000000000000
+      internalID: 401193171595684689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_34
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 94
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1891680424efa36d0800000000000000
+      internalID: -3009813840439928447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_35
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccac4611a88024a0800000000000000
+      internalID: -6620141226789393212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_36
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 65
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a29146e620cef90800000000000000
+      internalID: -6923155854026266084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_37
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 67
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3246e710bee317570800000000000000
+      internalID: 8462614353869169699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_38
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 65
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6c48661b7cf89a0800000000000000
+      internalID: -6228540194886990098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_39
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43ffef4412f673b0800000000000000
+      internalID: -5514954524614200500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_40
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 59
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14f3b835170cd88f0800000000000000
+      internalID: -536561187621748927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_41
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 38
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab4ca7263ac8c490800000000000000
+      internalID: -7725702826811438164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_42
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 49
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1086cededf6c3c7e0800000000000000
+      internalID: -1746333436568901631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_43
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 34
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184d821574e054a70800000000000000
+      internalID: 8810463945487340673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_44
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 12
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e16897d5a5741540800000000000000
+      internalID: 4977732843298382313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: road_dat_mask_45
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 0
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47079519bfaf4bb20800000000000000
+      internalID: 3149417997821112436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      road_dat_mask_0: 8030197574420843483
+      road_dat_mask_1: 3569694201828971786
+      road_dat_mask_10: 3338876617319058491
+      road_dat_mask_11: 6564242352672377598
+      road_dat_mask_12: -3954023157244746535
+      road_dat_mask_13: 1797448994098388030
+      road_dat_mask_14: -4132127321315081072
+      road_dat_mask_15: 6146419315604887200
+      road_dat_mask_16: 9046411685035060648
+      road_dat_mask_17: 5281873362496444144
+      road_dat_mask_18: 8070017255743836068
+      road_dat_mask_19: -851481735165919045
+      road_dat_mask_2: 1523376083920962794
+      road_dat_mask_20: 5592652054063387442
+      road_dat_mask_21: 444385304737636651
+      road_dat_mask_22: 4359226147448719586
+      road_dat_mask_23: 8635385794853383218
+      road_dat_mask_24: 7112100196476171971
+      road_dat_mask_25: 7387046037947000778
+      road_dat_mask_26: -6783167498306724655
+      road_dat_mask_27: -365637911676103680
+      road_dat_mask_28: 6900338225318598259
+      road_dat_mask_29: 2062468184904732532
+      road_dat_mask_3: -6430187297739923230
+      road_dat_mask_30: 4827912860724888755
+      road_dat_mask_31: 6151106105607332439
+      road_dat_mask_32: 2191224635726231447
+      road_dat_mask_33: 401193171595684689
+      road_dat_mask_34: -3009813840439928447
+      road_dat_mask_35: -6620141226789393212
+      road_dat_mask_36: -6923155854026266084
+      road_dat_mask_37: 8462614353869169699
+      road_dat_mask_38: -6228540194886990098
+      road_dat_mask_39: -5514954524614200500
+      road_dat_mask_4: -7375872618000241200
+      road_dat_mask_40: -536561187621748927
+      road_dat_mask_41: -7725702826811438164
+      road_dat_mask_42: -1746333436568901631
+      road_dat_mask_43: 8810463945487340673
+      road_dat_mask_44: 4977732843298382313
+      road_dat_mask_45: 3149417997821112436
+      road_dat_mask_5: -52197757274608314
+      road_dat_mask_6: -8938481618177231021
+      road_dat_mask_7: 3579860286155522984
+      road_dat_mask_8: 364160742356294854
+      road_dat_mask_9: 7006382318343948431
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

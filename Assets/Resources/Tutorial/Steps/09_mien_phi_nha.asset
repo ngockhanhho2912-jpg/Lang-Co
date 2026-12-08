@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ca61613b87e5c4e9b45976596bb773, type: 3}
+  m_Name: 09_mien_phi_nha
+  m_EditorClassIdentifier: 
+  id: mien_phi_nha
+  text: "C\xF2n d\u01B0\u1EDBi 5 ph\xFAt n\xEAn \u0111\u01B0\u1EE3c t\u0103ng t\u1ED1c
+    mi\u1EC5n ph\xED. B\u1EA5m n\xFAt Mi\u1EC5n ph\xED nh\xE9! (L\xE2u h\u01A1n th\xEC
+    tr\u1EA3 n\xE9n v\xE0ng.)"
+  dialog: 0
+  target: 23
+  param: nha_tranh_san_phoi
+  amount: 0
+  done: 7
+  blockInput: 1
+  noDim: 0
+  action: 0
+  skip: 2
+  skipId: 
+  needs: 8
+  rewindTo: tang_toc_nha
+  checkpoint: 0

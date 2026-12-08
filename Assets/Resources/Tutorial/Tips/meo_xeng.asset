@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: meo_xeng
+  m_EditorClassIdentifier: Assembly-CSharp:LangCo.Tutorial:TutorialTip
+  id: meo_xeng
+  text: "B\u1EA1n c\xF3 x\u1EBBng r\u1ED3i! Gom \u0111\u1EE7 x\u1EBBng trong Nhi\u1EC7m
+    v\u1EE5 h\u1EB1ng ng\xE0y \u0111\u1EC3 \u0111\u1ED5i c\xF4ng tr\xECnh v\xE0ng."
+  trigger: 6
+  param: 
+  amount: 0
+  target: 7
+  dialog: 0

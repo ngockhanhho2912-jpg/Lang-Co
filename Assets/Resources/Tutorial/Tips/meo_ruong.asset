@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: meo_ruong
+  m_EditorClassIdentifier: Assembly-CSharp:LangCo.Tutorial:TutorialTip
+  id: meo_ruong
+  text: "Ru\u1ED9ng l\xFAa l\u1EDBn d\u1EA7n theo th\u1EDDi gian. L\xFAa ch\xEDn
+    th\xEC ch\u1EA1m v\xE0o ru\u1ED9ng \u0111\u1EC3 thu ho\u1EA1ch."
+  trigger: 4
+  param: ruong
+  amount: 0
+  target: 0
+  dialog: 0

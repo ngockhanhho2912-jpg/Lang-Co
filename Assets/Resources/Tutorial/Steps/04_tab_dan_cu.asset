@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ca61613b87e5c4e9b45976596bb773, type: 3}
+  m_Name: 04_tab_dan_cu
+  m_EditorClassIdentifier: 
+  id: tab_dan_cu
+  text: "M\u1EE5c D\xE2n c\u01B0 c\xF3 c\xE1c ng\xF4i nh\xE0 cho d\xE2n l\xE0ng \u1EDF."
+  dialog: 0
+  target: 10
+  param: DanCu
+  amount: 0
+  done: 3
+  blockInput: 1
+  noDim: 0
+  action: 0
+  skip: 1
+  skipId: nha_tranh_san_phoi
+  needs: 1
+  rewindTo: mo_shop_nha
+  checkpoint: 0

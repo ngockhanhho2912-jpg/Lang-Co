@@ -1,0 +1,567 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3beab8eaf197f54ea750900e5578fd6, type: 3}
+  m_Name: QuestCatalog
+  m_EditorClassIdentifier: 
+  achievements:
+  - id: Q_01
+    level: 1
+    group: "C\xF3 s\u1EB5n"
+    text: "Ch\u01A1i 3 ng\xE0y li\xEAn ti\u1EBFp"
+    action: LOGIN_STREAK
+    target: 
+    count: 3
+    condition: 
+    coin: 10000
+    gold: 0
+  - id: Q_02
+    level: 1
+    group: "C\xF3 s\u1EB5n"
+    text: "Thu h\xFAt 25 C\u01B0 d\xE2n"
+    action: POPULATION
+    target: 
+    count: 25
+    condition: "T\u1ED5ng d\xE2n s\u1ED1 \u0111\u1EA1t m\u1EE9c"
+    coin: 15000
+    gold: 0
+  - id: Q_03
+    level: 1
+    group: "C\xF3 s\u1EB5n"
+    text: "X\xE2y 5 c\xF4ng tr\xECnh d\xE2n c\u01B0"
+    action: BUILD_TYPE
+    target: "D\xE2n c\u01B0"
+    count: 5
+    condition: 
+    coin: 10000
+    gold: 0
+  - id: Q_04
+    level: 1
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y kh\u1EBF tr\u01B0\u1EDBc Nh\xE0 tranh s\xE2n ph\u01A1i"
+    action: PLACE_DECO
+    target: "DECO_01 C\xE2y kh\u1EBF con"
+    count: 2
+    condition: "K\u1EC1 RES_01 Nh\xE0 tranh s\xE2n ph\u01A1i"
+    coin: 3000
+    gold: 0
+  - id: Q_05
+    level: 1
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 1 c\xE2y \u0111a c\u1ED5 th\u1EE5 \u1EDF \u0111\u1EA7u x\xF3m"
+    action: PLACE_DECO
+    target: "DECO_05 C\xE2y \u0111a c\u1ED5 th\u1EE5"
+    count: 1
+    condition: 
+    coin: 5000
+    gold: 0
+  - id: Q_06
+    level: 2
+    group: "C\xF3 s\u1EB5n"
+    text: "Thu h\xFAt 25 Nh\xE2n vi\xEAn"
+    action: JOBS
+    target: 
+    count: 25
+    condition: "T\u1ED5ng nh\xE2n vi\xEAn \u0111ang l\xE0m vi\u1EC7c"
+    coin: 15000
+    gold: 0
+  - id: Q_07
+    level: 2
+    group: "C\xF3 s\u1EB5n"
+    text: "X\xE2y 5 c\xF4ng tr\xECnh d\xE2n c\u01B0"
+    action: BUILD_TYPE
+    target: "D\xE2n c\u01B0"
+    count: 5
+    condition: 
+    coin: 20000
+    gold: 0
+  - id: Q_08
+    level: 2
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "\u0110\xE0o m\u1ED9t d\xF2ng su\u1ED1i nh\u1ECF ch\u1EA3y ngang x\xF3m"
+    action: PLACE_TILE
+    target: "\xD4 n\u01B0\u1EDBc"
+    count: 10
+    condition: "10 \xF4 n\u01B0\u1EDBc n\u1ED1i li\u1EC1n nhau"
+    coin: 8000
+    gold: 1
+  - id: Q_09
+    level: 2
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 3 c\xE2y chu\u1ED1i con d\u1ECDc b\u1EDD su\u1ED1i"
+    action: PLACE_DECO
+    target: "DECO_06 C\xE2y chu\u1ED1i con"
+    count: 3
+    condition: "K\u1EC1 \xF4 n\u01B0\u1EDBc"
+    coin: 5000
+    gold: 0
+  - id: Q_10
+    level: 2
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y b\u01B0\u1EDFi con quanh Nh\xE0 tranh 3 gian"
+    action: PLACE_DECO
+    target: "DECO_02 C\xE2y b\u01B0\u1EDFi con"
+    count: 2
+    condition: "K\u1EC1 RES_04 Nh\xE0 tranh 3 gian"
+    coin: 5000
+    gold: 0
+  - id: Q_11
+    level: 3
+    group: "C\xF3 s\u1EB5n"
+    text: "X\xE2y 5 c\xF4ng tr\xECnh th\u01B0\u01A1ng m\u1EA1i"
+    action: BUILD_TYPE
+    target: "Th\u01B0\u01A1ng m\u1EA1i"
+    count: 5
+    condition: 
+    coin: 40000
+    gold: 0
+  - id: Q_12
+    level: 3
+    group: "C\xF3 s\u1EB5n"
+    text: "T\u0103ng t\u1ED1c 5 l\u1EA7n"
+    action: SPEEDUP
+    target: 
+    count: 5
+    condition: 
+    coin: 15000
+    gold: 0
+  - id: Q_13
+    level: 3
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "K\xE9o d\xE0i d\xF2ng su\u1ED1i ch\u1EA3y v\xF2ng quanh x\xF3m"
+    action: PLACE_TILE
+    target: "\xD4 n\u01B0\u1EDBc"
+    count: 25
+    condition: "D\xF2ng su\u1ED1i li\u1EC1n m\u1EA1ch d\xE0i \xEDt nh\u1EA5t 25 \xF4"
+    coin: 12000
+    gold: 0
+  - id: Q_14
+    level: 3
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y chu\u1ED1i c\u1EA1nh Nh\xE0 ng\xF3i v\u01B0\u1EDDn
+      rau"
+    action: PLACE_DECO
+    target: "DECO_07 C\xE2y chu\u1ED1i"
+    count: 2
+    condition: "K\u1EC1 RES_09 Nh\xE0 ng\xF3i v\u01B0\u1EDDn rau"
+    coin: 8000
+    gold: 0
+  - id: Q_15
+    level: 3
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "L\xE0m \u0111\u01B0\u1EDDng \u0111\u1EA5t n\u1ED1i nh\xE0 tranh ra s\u1EA1p
+      ch\u1EE3"
+    action: PLACE_TILE
+    target: "\xD4 \u0111\u1EA5t"
+    count: 15
+    condition: "15 \xF4 \u0111\u01B0\u1EDDng \u0111\u1EA5t n\u1ED1i li\u1EC1n"
+    coin: 6000
+    gold: 0
+  - id: Q_16
+    level: 4
+    group: "C\xF3 s\u1EB5n"
+    text: "Mua 2 l\xF4 \u0111\u1EA5t"
+    action: BUY_LAND
+    target: "Khu \u0111\u1EA5t"
+    count: 2
+    condition: 
+    coin: 100
+    gold: 0
+  - id: Q_17
+    level: 4
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y \u0111a c\u1ED5 th\u1EE5 hai b\xEAn C\u1ED5ng l\xE0ng"
+    action: PLACE_DECO
+    target: "DECO_05 C\xE2y \u0111a c\u1ED5 th\u1EE5"
+    count: 2
+    condition: "K\u1EC1 COMM_01 C\u1ED5ng l\xE0ng"
+    coin: 15000
+    gold: 2
+  - id: Q_18
+    level: 4
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 4 c\xE2y sung con d\u1ECDc b\u1EDD su\u1ED1i"
+    action: PLACE_DECO
+    target: "DECO_08 C\xE2y sung con"
+    count: 4
+    condition: "K\u1EC1 \xF4 n\u01B0\u1EDBc"
+    coin: 10000
+    gold: 0
+  - id: Q_19
+    level: 4
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y kh\u1EBF c\u1EA1nh s\xE2n ph\u01A1i th\xF3c"
+    action: PLACE_DECO
+    target: "DECO_03 C\xE2y kh\u1EBF"
+    count: 2
+    condition: "K\u1EC1 RES_12 Nh\xE0 ng\xF3i ph\u01A1i th\xF3c"
+    coin: 10000
+    gold: 0
+  - id: Q_20
+    level: 5
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 4 c\xE2y kh\u1EBF quanh Ao l\xE0ng"
+    action: PLACE_DECO
+    target: "DECO_03 C\xE2y kh\u1EBF"
+    count: 4
+    condition: "K\u1EC1 COMM_02 Ao l\xE0ng"
+    coin: 20000
+    gold: 0
+  - id: Q_21
+    level: 5
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "D\u1EABn n\u01B0\u1EDBc su\u1ED1i ch\u1EA3y v\xE0o Ao l\xE0ng"
+    action: PLACE_TILE
+    target: "\xD4 n\u01B0\u1EDBc"
+    count: 1
+    condition: "\xD4 n\u01B0\u1EDBc k\u1EC1 COMM_02 Ao l\xE0ng v\xE0 li\u1EC1n m\u1EA1ch
+      v\u1EDBi d\xF2ng su\u1ED1i \u2265 25 \xF4"
+    coin: 20000
+    gold: 2
+  - id: Q_22
+    level: 5
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y m\xEDt con sau Nh\xE0 ng\xF3i c\xF3 v\u1EA1i t\u01B0\u01A1ng"
+    action: PLACE_DECO
+    target: "DECO_09 C\xE2y m\xEDt con"
+    count: 2
+    condition: "K\u1EC1 RES_14 Nh\xE0 ng\xF3i c\xF3 v\u1EA1i t\u01B0\u01A1ng"
+    coin: 15000
+    gold: 0
+  - id: Q_23
+    level: 6
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "L\xE1t s\xE2n g\u1EA1ch quanh Gi\u1EBFng l\xE0ng"
+    action: PLACE_TILE
+    target: "\xD4 g\u1EA1ch"
+    count: 12
+    condition: "12 \xF4 g\u1EA1ch k\u1EC1 COMM_03 Gi\u1EBFng l\xE0ng"
+    coin: 25000
+    gold: 0
+  - id: Q_24
+    level: 6
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y cau con b\xEAn Nh\xE0 ng\xF3i ch\u1EEF L"
+    action: PLACE_DECO
+    target: "DECO_11 C\xE2y cau con"
+    count: 2
+    condition: "K\u1EC1 RES_15 Nh\xE0 ng\xF3i ch\u1EEF L"
+    coin: 20000
+    gold: 0
+  - id: Q_25
+    level: 6
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 3 c\xE2y m\xEDt ven b\u1EDD su\u1ED1i"
+    action: PLACE_DECO
+    target: "DECO_10 C\xE2y m\xEDt"
+    count: 3
+    condition: "K\u1EC1 \xF4 n\u01B0\u1EDBc"
+    coin: 20000
+    gold: 0
+  - id: Q_26
+    level: 7
+    group: "C\xF3 s\u1EB5n"
+    text: "X\xE2y 5 c\xF4ng tr\xECnh c\u1ED9ng \u0111\u1ED3ng"
+    action: BUILD_TYPE
+    target: "C\u1ED9ng \u0111\u1ED3ng"
+    count: 5
+    condition: 
+    coin: 0
+    gold: 5
+  - id: Q_28
+    level: 7
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng h\xE0ng cau 5 c\xE2y d\u1ECDc \u0111\u01B0\u1EDDng v\xE0o l\xE0ng"
+    action: PLACE_DECO
+    target: "DECO_12 C\xE2y cau"
+    count: 5
+    condition: "K\u1EC1 \xF4 \u0111\u01B0\u1EDDng (\u0111\u1EA5t ho\u1EB7c g\u1EA1ch)"
+    coin: 30000
+    gold: 0
+  - id: Q_29
+    level: 7
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y b\u01B0\u1EDFi c\u1EA1nh chu\u1ED3ng tr\xE2u"
+    action: PLACE_DECO
+    target: "DECO_04 C\xE2y b\u01B0\u1EDFi"
+    count: 2
+    condition: "K\u1EC1 RES_17 Nh\xE0 ng\xF3i chu\u1ED3ng tr\xE2u"
+    coin: 25000
+    gold: 0
+  - id: Q_30
+    level: 8
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 4 c\xE2y sung quanh Mi\u1EBFu"
+    action: PLACE_DECO
+    target: "DECO_13 C\xE2y sung"
+    count: 4
+    condition: "K\u1EC1 COMM_05 Mi\u1EBFu"
+    coin: 40000
+    gold: 0
+  - id: Q_31
+    level: 8
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Trang tr\xED hai b\xEAn b\u1EDD su\u1ED1i"
+    action: PLACE_DECO
+    target: "C\xE2y b\u1EA5t k\u1EF3"
+    count: 6
+    condition: "6 c\xE2y k\u1EC1 \xF4 n\u01B0\u1EDBc, c\xF3 \u1EDF c\u1EA3 hai b\xEAn
+      d\xF2ng su\u1ED1i"
+    coin: 35000
+    gold: 0
+  - id: Q_32
+    level: 8
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "L\xE1t \u0111\u01B0\u1EDDng g\u1EA1ch t\u1EEB C\u1ED5ng l\xE0ng v\xE0o
+      Mi\u1EBFu"
+    action: PLACE_TILE
+    target: "\xD4 g\u1EA1ch"
+    count: 20
+    condition: "\u0110\u01B0\u1EDDng g\u1EA1ch li\u1EC1n m\u1EA1ch n\u1ED1i COMM_01
+      C\u1ED5ng l\xE0ng v\u1EDBi COMM_05 Mi\u1EBFu"
+    coin: 35000
+    gold: 0
+  - id: Q_33
+    level: 8
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 3 c\xE2y kh\u1EBF quanh Nh\xE0 v\u01B0\u1EDDn c\xE2y tr\xE1i"
+    action: PLACE_DECO
+    target: "DECO_03 C\xE2y kh\u1EBF"
+    count: 3
+    condition: "K\u1EC1 RES_19 Nh\xE0 v\u01B0\u1EDDn c\xE2y tr\xE1i"
+    coin: 35000
+    gold: 0
+  - id: Q_34
+    level: 9
+    group: "C\xF3 s\u1EB5n"
+    text: "X\xE2y 5 c\xF4ng tr\xECnh hi\u1EBFm"
+    action: BUILD_RARE
+    target: "C\xF4ng tr\xECnh v\xE0ng"
+    count: 5
+    condition: 
+    coin: 0
+    gold: 15
+  - id: Q_35
+    level: 9
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng l\u0169y tre l\xE0ng"
+    action: PLACE_DECO
+    target: "DECO_14 C\xE2y tre"
+    count: 8
+    condition: "8 c\xE2y tre \u0111\u1EB7t \u1EDF r\xECa khu \u0111\u1EA5t \u0111\xE3
+      m\u1EDF"
+    coin: 50000
+    gold: 3
+  - id: Q_36
+    level: 9
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 2 c\xE2y \u0111a c\u1ED5 th\u1EE5 tr\u01B0\u1EDBc s\xE2n \u0110\xECnh
+      l\xE0ng"
+    action: PLACE_DECO
+    target: "DECO_05 C\xE2y \u0111a c\u1ED5 th\u1EE5"
+    count: 2
+    condition: "K\u1EC1 COMM_06 \u0110\xECnh l\xE0ng"
+    coin: 45000
+    gold: 0
+  - id: Q_37
+    level: 9
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 4 c\xE2y cau quanh Ph\u1EE7 ao sen"
+    action: PLACE_DECO
+    target: "DECO_12 C\xE2y cau"
+    count: 4
+    condition: "K\u1EC1 RES_22 Ph\u1EE7 ao sen"
+    coin: 45000
+    gold: 0
+  - id: Q_38
+    level: 10
+    group: "C\xF3 s\u1EB5n"
+    text: "5 N\xE2ng c\u1EA5p l\xEAn c\u1EA5p \u0111\u1ED9 10"
+    action: UPGRADE_TO_LV
+    target: "M\u1ECDi c\xF4ng tr\xECnh"
+    count: 5
+    condition: "5 c\xF4ng tr\xECnh \u0111\u1EA1t c\u1EA5p 10"
+    coin: 0
+    gold: 10
+  - id: Q_39
+    level: 10
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Ho\xE0n th\xE0nh d\xF2ng su\u1ED1i bao quanh l\xE0ng"
+    action: PLACE_TILE
+    target: "\xD4 n\u01B0\u1EDBc"
+    count: 60
+    condition: "D\xF2ng su\u1ED1i li\u1EC1n m\u1EA1ch d\xE0i \xEDt nh\u1EA5t 60 \xF4"
+    coin: 80000
+    gold: 5
+  - id: Q_40
+    level: 10
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "L\xE1t s\xE2n \u0111\xECnh b\u1EB1ng g\u1EA1ch"
+    action: PLACE_TILE
+    target: "\xD4 g\u1EA1ch"
+    count: 16
+    condition: "16 \xF4 g\u1EA1ch k\u1EC1 COMM_06 \u0110\xECnh l\xE0ng"
+    coin: 70000
+    gold: 0
+  - id: Q_41
+    level: 10
+    group: "L\xE0m \u0111\u1EB9p"
+    text: "Tr\u1ED3ng 4 c\xE2y cau con quanh Nh\xE0 c\u1ED5 b\u1EC3 c\u1EA1n"
+    action: PLACE_DECO
+    target: "DECO_11 C\xE2y cau con"
+    count: 4
+    condition: "K\u1EC1 RES_21 Nh\xE0 c\u1ED5 b\u1EC3 c\u1EA1n"
+    coin: 60000
+    gold: 0
+  daily:
+  - id: DQ_A01
+    slot: 0
+    text: "Ch\u01A1i {n} ph\xFAt trong ng\xE0y"
+    action: PLAY_TIME
+    target: 
+    levelOpen: 1
+    amounts: 1e0000001e0000001e0000001e0000001e0000001e0000001e0000001e0000001e0000001e000000
+    shovels: 4
+  - id: DQ_A02
+    slot: 0
+    text: "Thu ti\u1EC1n t\u1EEB c\xF4ng tr\xECnh th\u01B0\u01A1ng m\u1EA1i {n} l\u1EA7n"
+    action: COLLECT
+    target: "Th\u01B0\u01A1ng m\u1EA1i"
+    levelOpen: 1
+    amounts: 0a0000000a0000000c0000000c0000000f0000000f0000000f000000140000001400000014000000
+    shovels: 4
+  - id: DQ_A03
+    slot: 0
+    text: "Thu \u0111\u01B0\u1EE3c {n} ti\u1EC1n \u0111\u1ED3ng"
+    action: EARN_COIN
+    target: 
+    levelOpen: 1
+    amounts: 50c3000070110100905f0100b0ad0100d0fb010000710200400d030090d00300e093040000e20400
+    shovels: 4
+  - id: DQ_A04
+    slot: 0
+    text: "Tr\u1ED3ng {n} c\xE2y trang tr\xED"
+    action: PLACE_DECO
+    target: "C\xE2y b\u1EA5t k\u1EF3"
+    levelOpen: 1
+    amounts: 03000000030000000400000004000000050000000500000005000000060000000600000006000000
+    shovels: 4
+  - id: DQ_B01
+    slot: 1
+    text: "X\xE2y {n} c\xF4ng tr\xECnh d\xE2n c\u01B0"
+    action: BUILD_TYPE
+    target: "D\xE2n c\u01B0"
+    levelOpen: 1
+    amounts: 02000000010000000100000001000000010000000100000001000000010000000100000001000000
+    shovels: 6
+  - id: DQ_B02
+    slot: 1
+    text: "X\xE2y {n} c\xF4ng tr\xECnh th\u01B0\u01A1ng m\u1EA1i"
+    action: BUILD_TYPE
+    target: "Th\u01B0\u01A1ng m\u1EA1i"
+    levelOpen: 1
+    amounts: 02000000020000000300000003000000030000000200000002000000020000000200000002000000
+    shovels: 6
+  - id: DQ_B03
+    slot: 1
+    text: "X\xE2y {n} c\xF4ng tr\xECnh c\u1ED9ng \u0111\u1ED3ng"
+    action: BUILD_TYPE
+    target: "C\u1ED9ng \u0111\u1ED3ng"
+    levelOpen: 4
+    amounts: 00000000000000000000000001000000010000000100000001000000010000000100000001000000
+    shovels: 6
+  - id: DQ_B04
+    slot: 1
+    text: "X\xE2y {n} c\xF4ng tr\xECnh hi\u1EBFm"
+    action: BUILD_RARE
+    target: "Danh s\xE1ch m\u1EE5c 3"
+    levelOpen: 6
+    amounts: 00000000000000000000000000000000000000000100000001000000010000000100000001000000
+    shovels: 8
+  - id: DQ_B05
+    slot: 1
+    text: "\u0110\u1EB7t {n} \xF4 n\u01B0\u1EDBc ho\u1EB7c \xF4 \u0111\u01B0\u1EDDng"
+    action: PLACE_TILE
+    target: "\xD4 n\u01B0\u1EDBc, \xF4 \u0111\u1EA5t, \xF4 g\u1EA1ch"
+    levelOpen: 2
+    amounts: 000000000a0000000a0000000f0000000f0000000f00000014000000140000001400000014000000
+    shovels: 4
+  - id: DQ_C01
+    slot: 2
+    text: "Th\u1EF1c hi\u1EC7n {n} l\u1EA7n n\xE2ng c\u1EA5p"
+    action: UPGRADE
+    target: "M\u1ECDi c\xF4ng tr\xECnh"
+    levelOpen: 1
+    amounts: 02000000020000000200000002000000030000000300000003000000030000000400000004000000
+    shovels: 4
+  - id: DQ_C02
+    slot: 2
+    text: "T\u0103ng t\u1ED1c {n} l\u1EA7n"
+    action: SPEEDUP
+    target: 
+    levelOpen: 3
+    amounts: 00000000000000000200000002000000020000000300000003000000030000000300000003000000
+    shovels: 4
+  - id: DQ_C03
+    slot: 2
+    text: "Thu h\xFAt {n} c\u01B0 d\xE2n m\u1EDBi"
+    action: POPULATION_GAIN
+    target: 
+    levelOpen: 1
+    amounts: 140000001e000000280000003c00000050000000640000007800000096000000b4000000c8000000
+    shovels: 4
+  - id: DQ_C04
+    slot: 2
+    text: "Ho\xE0n th\xE0nh {n} nhi\u1EC7m v\u1EE5 ch\xEDnh"
+    action: QUEST_DONE
+    target: "Tab Nhi\u1EC7m v\u1EE5"
+    levelOpen: 1
+    amounts: 01000000010000000100000001000000010000000100000001000000010000000100000001000000
+    shovels: 4
+  - id: DQ_C05
+    slot: 2
+    text: "Mua {n} l\xF4 \u0111\u1EA5t"
+    action: BUY_LAND
+    target: "Khu \u0111\u1EA5t"
+    levelOpen: 5
+    amounts: 00000000000000000000000000000000010000000100000001000000010000000100000001000000
+    shovels: 6
+  dailyLevels:
+  - shovelsNeeded: 20
+    coinReward: 10000
+    goldReward: 1
+  - shovelsNeeded: 20
+    coinReward: 15000
+    goldReward: 1
+  - shovelsNeeded: 20
+    coinReward: 20000
+    goldReward: 1
+  - shovelsNeeded: 30
+    coinReward: 25000
+    goldReward: 1
+  - shovelsNeeded: 30
+    coinReward: 30000
+    goldReward: 1
+  - shovelsNeeded: 30
+    coinReward: 40000
+    goldReward: 1
+  - shovelsNeeded: 40
+    coinReward: 50000
+    goldReward: 1
+  - shovelsNeeded: 40
+    coinReward: 60000
+    goldReward: 1
+  - shovelsNeeded: 40
+    coinReward: 70000
+    goldReward: 1
+  - shovelsNeeded: 40
+    coinReward: 80000
+    goldReward: 1

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ca61613b87e5c4e9b45976596bb773, type: 3}
+  m_Name: 02_keo_ban_do
+  m_EditorClassIdentifier: 
+  id: keo_ban_do
+  text: "D\xF9ng m\u1ED9t ng\xF3n tay k\xE9o \u0111\u1EC3 \u0111i quanh l\xE0ng,
+    ch\u1EE5m hai ng\xF3n \u0111\u1EC3 ph\xF3ng to, thu nh\u1ECF. B\u1EA1n th\u1EED
+    k\xE9o b\u1EA3n \u0111\u1ED3 xem n\xE0o!"
+  dialog: 0
+  target: 0
+  param: 
+  amount: 0
+  done: 1
+  blockInput: 0
+  noDim: 0
+  action: 0
+  skip: 0
+  skipId: 
+  needs: 0
+  rewindTo: 
+  checkpoint: 0

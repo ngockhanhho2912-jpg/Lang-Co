@@ -1,0 +1,1729 @@
+fileFormatVersion: 2
+guid: 0dbccf6ecc131f647bdfe3592315c3cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4336705452546928534
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_0"
+  - first:
+      213: -7404080467880756283
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_1"
+  - first:
+      213: -8759003516855397912
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_2"
+  - first:
+      213: -5737356642029067252
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_3"
+  - first:
+      213: 5643009611140240794
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_4"
+  - first:
+      213: -7829458553018191491
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_5"
+  - first:
+      213: -2475643462733242785
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_6"
+  - first:
+      213: 6174133755326313660
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_7"
+  - first:
+      213: 7526199151202840510
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_8"
+  - first:
+      213: -2102996307609565258
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_9"
+  - first:
+      213: -4318461272703696269
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_10"
+  - first:
+      213: 1886860686671784319
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_11"
+  - first:
+      213: 6821931705890767976
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_12"
+  - first:
+      213: -3569503878992069299
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_13"
+  - first:
+      213: 251480538233833414
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_14"
+  - first:
+      213: -7030978645643268171
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_15"
+  - first:
+      213: 500129021891106971
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_16"
+  - first:
+      213: -3589815447790855753
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_17"
+  - first:
+      213: 3789858019682617844
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_18"
+  - first:
+      213: 5377933849575096084
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_19"
+  - first:
+      213: -2460509504522884124
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_20"
+  - first:
+      213: 9084219819486856727
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_21"
+  - first:
+      213: 5003280743921392039
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_22"
+  - first:
+      213: -8258384052512250681
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_23"
+  - first:
+      213: 3468299990957228930
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_24"
+  - first:
+      213: 383163460020716168
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_25"
+  - first:
+      213: 1932706260651834518
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_26"
+  - first:
+      213: 7777719402709884944
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_27"
+  - first:
+      213: -4870417663803288626
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_28"
+  - first:
+      213: -8806216507840531486
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_29"
+  - first:
+      213: -1989773374848974767
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_30"
+  - first:
+      213: -6595705903954970518
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_31"
+  - first:
+      213: -6462349635274585452
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_32"
+  - first:
+      213: 7513718858818037620
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_33"
+  - first:
+      213: 525850166285406826
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_34"
+  - first:
+      213: 3090927401069120244
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_35"
+  - first:
+      213: 6163942756995551250
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_36"
+  - first:
+      213: -599208585457656732
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_37"
+  - first:
+      213: -5979248528452160233
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_38"
+  - first:
+      213: 3047428267634160420
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_39"
+  - first:
+      213: -8391869122439102410
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_40"
+  - first:
+      213: 5838692952040982819
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_41"
+  - first:
+      213: -8230061356390750270
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_42"
+  - first:
+      213: 5011004655053201518
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_43"
+  - first:
+      213: -8807382929946338818
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_44"
+  - first:
+      213: -8931735191839011915
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_45"
+  - first:
+      213: -8549564857390801301
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_46"
+  - first:
+      213: -9165024116425384272
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_47"
+  - first:
+      213: -8434401825958677705
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_48"
+  - first:
+      213: 1197974778913494501
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_49"
+  - first:
+      213: 5494882621458925467
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_50"
+  - first:
+      213: 925945789095104462
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_51"
+  - first:
+      213: 2127666230661574778
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_52"
+  - first:
+      213: 6064486391846483421
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_53"
+  - first:
+      213: -1788257091360989614
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_54"
+  - first:
+      213: 2789974958806470021
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_55"
+  - first:
+      213: 1397995475054132801
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_56"
+  - first:
+      213: 3973180490662118980
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_57"
+  - first:
+      213: 8730839403496914363
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_58"
+  - first:
+      213: -8276740954271306077
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_59"
+  - first:
+      213: -7702430304918563100
+    second: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_60"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_0"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 89
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60d0752e5de0d3c0800000000000000
+      internalID: -4336705452546928534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_1"
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 89
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb3f8ffa0c6f3990800000000000000
+      internalID: -7404080467880756283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_2"
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 90
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1df6765b4c17680800000000000000
+      internalID: -8759003516855397912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_3"
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04212a2880d060b0800000000000000
+      internalID: -5737356642029067252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_4"
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a951128e75fff4e40800000000000000
+      internalID: 5643009611140240794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_5"
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 76
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d71f4b3adec285390800000000000000
+      internalID: -7829458553018191491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_6"
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 82
+        width: 30
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5e544d136fb4add0800000000000000
+      internalID: -2475643462733242785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_7"
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 89
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb439f140fdeea550800000000000000
+      internalID: 6174133755326313660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_8"
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 90
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfaa44a04e627860800000000000000
+      internalID: 7526199151202840510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_9"
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 90
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b749f81008a0d2e0800000000000000
+      internalID: -2102996307609565258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_10"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37207384a5eb114c0800000000000000
+      internalID: -4318461272703696269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_11"
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 89
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79a8b92cc97f2a10800000000000000
+      internalID: 1886860686671784319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_12"
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864089b0ebe5cae50800000000000000
+      internalID: 6821931705890767976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_13"
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 133
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d7c445223967ec0800000000000000
+      internalID: -3569503878992069299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_14"
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 133
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c70a5597307d7300800000000000000
+      internalID: 251480538233833414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_15"
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 90
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf631b6c22fc6e90800000000000000
+      internalID: -7030978645643268171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_16"
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98dea312b0d0f600800000000000000
+      internalID: 500129021891106971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_17"
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 89
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b95731bed96e2ec0800000000000000
+      internalID: -3589815447790855753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_18"
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f909541ac7489430800000000000000
+      internalID: 3789858019682617844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_19"
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ff879b75242aa40800000000000000
+      internalID: 5377933849575096084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_20"
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 80
+        width: 23
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebe07854a38addd0800000000000000
+      internalID: -2460509504522884124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_21"
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 89
+        width: 55
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716c31aabc1a11e70800000000000000
+      internalID: 9084219819486856727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_22"
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a99cfcf3593f6540800000000000000
+      internalID: 5003280743921392039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_23"
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 134
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4a1438573546d80800000000000000
+      internalID: -8258384052512250681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_24"
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 90
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2830f774770e12030800000000000000
+      internalID: 3468299990957228930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_25"
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882c1750325415500800000000000000
+      internalID: 383163460020716168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_26"
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 80
+        width: 24
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c7359aa1a52da10800000000000000
+      internalID: 1932706260651834518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_27"
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 89
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010af21b69200fb60800000000000000
+      internalID: 7777719402709884944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_28"
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3973970fcc86cb0800000000000000
+      internalID: -4870417663803288626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_29"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 90
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3fbf25eb80ac580800000000000000
+      internalID: -8806216507840531486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_30"
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 105
+        width: 60
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150c89868a7e264e0800000000000000
+      internalID: -1989773374848974767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_31"
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 90
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6831d70d685774a0800000000000000
+      internalID: -6595705903954970518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_32"
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a4517ee3f1156a0800000000000000
+      internalID: -6462349635274585452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_33"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477a0022e77164860800000000000000
+      internalID: 7513718858818037620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_34"
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62958ea0f13c4700800000000000000
+      internalID: 525850166285406826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_35"
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa0f37481e25ea20800000000000000
+      internalID: 3090927401069120244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_36"
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 16
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210df8e8749ba8550800000000000000
+      internalID: 6163942756995551250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_37"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c9e6d57fe2fa7f0800000000000000
+      internalID: -599208585457656732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_38"
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 16
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715f4dd8421750da0800000000000000
+      internalID: -5979248528452160233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_39"
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 16
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42371da0dd3aa4a20800000000000000
+      internalID: 3047428267634160420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_40"
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 630c273ce771a8b80800000000000000
+      internalID: -8391869122439102410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_41"
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 16
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329cafe1e44370150800000000000000
+      internalID: 5838692952040982819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_42"
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7e8a41dc2f8cd80800000000000000
+      internalID: -8230061356390750270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_43"
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 26
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6066403f2aaa8540800000000000000
+      internalID: 5011004655053201518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_44"
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef995b383e3e5c580800000000000000
+      internalID: -8807382929946338818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_45"
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 16
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bb84965a2a1c0480800000000000000
+      internalID: -8931735191839011915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_46"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ede0b4f08d95980800000000000000
+      internalID: -8549564857390801301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_47"
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 16
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be939edf1b4fc080800000000000000
+      internalID: -9165024116425384272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_48"
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 16
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733b3d60a3cf2fa80800000000000000
+      internalID: -8434401825958677705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_49"
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5140bd6bf00a010800000000000000
+      internalID: 1197974778913494501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_50"
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97c68e81aeb14c40800000000000000
+      internalID: 5494882621458925467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_51"
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf48401ace99dc00800000000000000
+      internalID: 925945789095104462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_52"
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 16
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a707d27f92df68d10800000000000000
+      internalID: 2127666230661574778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_53"
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5333b0e32692450800000000000000
+      internalID: 6064486391846483421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_54"
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 16
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25eda5666a5de27e0800000000000000
+      internalID: -1788257091360989614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_55"
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d05ef617bf7b620800000000000000
+      internalID: 2789974958806470021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_56"
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 16
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e74384a7da66310800000000000000
+      internalID: 1397995475054132801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_57"
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 16
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4468d6efa92932730800000000000000
+      internalID: 3973180490662118980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_58"
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 16
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdba64fd2c2a2970800000000000000
+      internalID: 8730839403496914363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_59"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae2bb244fb132d80800000000000000
+      internalID: -8276740954271306077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_60"
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6102862787b1590800000000000000
+      internalID: -7702430304918563100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_0": -4336705452546928534
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_1": -7404080467880756283
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_10": -4318461272703696269
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_11": 1886860686671784319
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_12": 6821931705890767976
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_13": -3569503878992069299
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_14": 251480538233833414
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_15": -7030978645643268171
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_16": 500129021891106971
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_17": -3589815447790855753
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_18": 3789858019682617844
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_19": 5377933849575096084
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_2": -8759003516855397912
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_20": -2460509504522884124
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_21": 9084219819486856727
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_22": 5003280743921392039
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_23": -8258384052512250681
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_24": 3468299990957228930
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_25": 383163460020716168
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_26": 1932706260651834518
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_27": 7777719402709884944
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_28": -4870417663803288626
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_29": -8806216507840531486
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_3": -5737356642029067252
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_30": -1989773374848974767
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_31": -6595705903954970518
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_32": -6462349635274585452
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_33": 7513718858818037620
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_34": 525850166285406826
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_35": 3090927401069120244
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_36": 6163942756995551250
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_37": -599208585457656732
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_38": -5979248528452160233
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_39": 3047428267634160420
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_4": 5643009611140240794
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_40": -8391869122439102410
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_41": 5838692952040982819
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_42": -8230061356390750270
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_43": 5011004655053201518
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_44": -8807382929946338818
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_45": -8931735191839011915
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_46": -8549564857390801301
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_47": -9165024116425384272
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_48": -8434401825958677705
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_49": 1197974778913494501
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_5": -7829458553018191491
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_50": 5494882621458925467
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_51": 925945789095104462
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_52": 2127666230661574778
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_53": 6064486391846483421
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_54": -1788257091360989614
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_55": 2789974958806470021
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_56": 1397995475054132801
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_57": 3973180490662118980
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_58": 8730839403496914363
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_59": -8276740954271306077
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_6": -2475643462733242785
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_60": -7702430304918563100
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_7": 6174133755326313660
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_8": 7526199151202840510
+      "Offer \u2014 G\xF3i Ao sen (\u0110\xE3 mua)_9": -2102996307609565258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533774604384",
+    "project_id": "lang-co-b651a",
+    "storage_bucket": "lang-co-b651a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533774604384:android:db6dede4d018998d128b05",
+        "android_client_info": {
+          "package_name": "com.langco.langco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBd9gArqoi3Hd5fcjCck70lbIyR4X1iGSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

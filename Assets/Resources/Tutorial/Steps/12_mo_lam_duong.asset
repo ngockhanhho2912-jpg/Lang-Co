@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ca61613b87e5c4e9b45976596bb773, type: 3}
+  m_Name: 12_mo_lam_duong
+  m_EditorClassIdentifier: 
+  id: mo_lam_duong
+  text: "S\u1EA1p h\xE0ng ph\u1EA3i \u0111\u1EB7t tr\xEAn \u0111\u01B0\u1EDDng. B\u1EA5m
+    n\xFAt n\xE0y \u0111\u1EC3 l\xE0m \u0111\u01B0\u1EDDng."
+  dialog: 0
+  target: 2
+  param: 
+  amount: 0
+  done: 8
+  blockInput: 1
+  noDim: 0
+  action: 0
+  skip: 1
+  skipId: sap_rau_tuoi
+  needs: 0
+  rewindTo: 
+  checkpoint: 1

@@ -1,0 +1,1131 @@
+fileFormatVersion: 2
+guid: 65d19dece289d86428f0eee8996ae034
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8143957060895307075
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_0"
+  - first:
+      213: 5566077373894750026
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_1"
+  - first:
+      213: 1559375662749223967
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_2"
+  - first:
+      213: 4087141853229725929
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_3"
+  - first:
+      213: 7711936923218730033
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_4"
+  - first:
+      213: -5367540198168939714
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_5"
+  - first:
+      213: -152331099372833954
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_6"
+  - first:
+      213: -3296774478528799207
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_7"
+  - first:
+      213: 8407564169660754148
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_8"
+  - first:
+      213: -2083901450152960828
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_9"
+  - first:
+      213: 3045806793712015703
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_10"
+  - first:
+      213: -614026594294415583
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_11"
+  - first:
+      213: 9192854741385068454
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_12"
+  - first:
+      213: 7625632767545378365
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_13"
+  - first:
+      213: -3663163425834802139
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_14"
+  - first:
+      213: 5899061396119511796
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_15"
+  - first:
+      213: -6532390791770807167
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_16"
+  - first:
+      213: 237081344886492109
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_17"
+  - first:
+      213: -6324074023696080714
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_18"
+  - first:
+      213: -3985922489895735711
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_19"
+  - first:
+      213: -8462995324901619774
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_20"
+  - first:
+      213: 5756201706978179301
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_21"
+  - first:
+      213: 3346211623529388824
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_22"
+  - first:
+      213: 5251416059726246587
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_23"
+  - first:
+      213: -3737072352714465761
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_24"
+  - first:
+      213: -328233388529749485
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_25"
+  - first:
+      213: -6086751672516080064
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_26"
+  - first:
+      213: 2950344768214904426
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_27"
+  - first:
+      213: -2175984350612616279
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_28"
+  - first:
+      213: 1426296491447852541
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_29"
+  - first:
+      213: -413414385030996699
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_30"
+  - first:
+      213: -5453956562740121966
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_31"
+  - first:
+      213: -5865275927413475298
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_32"
+  - first:
+      213: 1695958772941646878
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_33"
+  - first:
+      213: -6882894864367301954
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_34"
+  - first:
+      213: 1693736317452966532
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_35"
+  - first:
+      213: 1289213207112764909
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_36"
+  - first:
+      213: -4953895971608878549
+    second: "SpeedUp \u2014 Mi\u1EC5n ph\xED_37"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_0"
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 153
+        width: 29
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345f2b06cc5250170800000000000000
+      internalID: 8143957060895307075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_1"
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 133
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4fe55791edae3d40800000000000000
+      internalID: 5566077373894750026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_2"
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 133
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c8e8147e304a510800000000000000
+      internalID: 1559375662749223967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_3"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8b3646cd178b830800000000000000
+      internalID: 4087141853229725929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_4"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 89
+        width: 39
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cdba6a5cd460b60800000000000000
+      internalID: 7711936923218730033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_5"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 90
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33b282d0aaa285b0800000000000000
+      internalID: -5367540198168939714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_6"
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5333a51cafc2edf0800000000000000
+      internalID: -152331099372833954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_7"
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e97be24118f32d0800000000000000
+      internalID: -3296774478528799207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_8"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e86eee211bada470800000000000000
+      internalID: 8407564169660754148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_9"
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc16bc0cae7413e0800000000000000
+      internalID: -2083901450152960828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_10"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 82
+        width: 30
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7591da93421e44a20800000000000000
+      internalID: 3045806793712015703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_11"
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 89
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f3074d01a8a77f0800000000000000
+      internalID: -614026594294415583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_12"
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afb5047ea4939f70800000000000000
+      internalID: 9192854741385068454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_13"
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d360f198990b3d960800000000000000
+      internalID: 7625632767545378365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_14"
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524e9e0c544d92dc0800000000000000
+      internalID: -3663163425834802139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_15"
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 89
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f26cefc51dadd150800000000000000
+      internalID: 5899061396119511796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_16"
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 89
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184e77a5f294855a0800000000000000
+      internalID: -6532390791770807167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_17"
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbc4d02a384a4300800000000000000
+      internalID: 237081344886492109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_18"
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 90
+        width: 59
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0e15c8e206c38a0800000000000000
+      internalID: -6324074023696080714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_19"
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 133
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e268f1d982fa8c0800000000000000
+      internalID: -3985922489895735711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_20"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 89
+        width: 41
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7827347966d8a80800000000000000
+      internalID: -8462995324901619774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_21"
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e87eef64f222ef40800000000000000
+      internalID: 5756201706978179301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_22"
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b90cb1eb1207e20800000000000000
+      internalID: 3346211623529388824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_23"
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 90
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2b3c74517c0e840800000000000000
+      internalID: 5251416059726246587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_24"
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 89
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e558cbe70432cc0800000000000000
+      internalID: -3737072352714465761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_25"
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 105
+        width: 60
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312f241e871e17bf0800000000000000
+      internalID: -328233388529749485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_26"
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 90
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e0aa35a93878ba0800000000000000
+      internalID: -6086751672516080064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_27"
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 90
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ea1626feab1f820800000000000000
+      internalID: 2950344768214904426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_28"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 16
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab0de013c95dc1e0800000000000000
+      internalID: -2175984350612616279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_29"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd92252a193bc310800000000000000
+      internalID: 1426296491447852541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_30"
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 16
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dd033aec1434af0800000000000000
+      internalID: -413414385030996699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_31"
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ee6790767af44b0800000000000000
+      internalID: -5453956562740121966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_32"
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18bedc9e9a5a9ea0800000000000000
+      internalID: -5865275927413475298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_33"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ce4e6b481498710800000000000000
+      internalID: 1695958772941646878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_34"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 16
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebac607869b0b70a0800000000000000
+      internalID: -6882894864367301954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_35"
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a56f8f43c518710800000000000000
+      internalID: 1693736317452966532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_36"
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dedc2b1d49434e110800000000000000
+      internalID: 1289213207112764909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Mi\u1EC5n ph\xED_37"
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22a3065cd9304bb0800000000000000
+      internalID: -4953895971608878549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_0": 8143957060895307075
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_1": 5566077373894750026
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_10": 3045806793712015703
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_11": -614026594294415583
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_12": 9192854741385068454
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_13": 7625632767545378365
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_14": -3663163425834802139
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_15": 5899061396119511796
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_16": -6532390791770807167
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_17": 237081344886492109
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_18": -6324074023696080714
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_19": -3985922489895735711
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_2": 1559375662749223967
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_20": -8462995324901619774
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_21": 5756201706978179301
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_22": 3346211623529388824
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_23": 5251416059726246587
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_24": -3737072352714465761
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_25": -328233388529749485
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_26": -6086751672516080064
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_27": 2950344768214904426
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_28": -2175984350612616279
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_29": 1426296491447852541
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_3": 4087141853229725929
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_30": -413414385030996699
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_31": -5453956562740121966
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_32": -5865275927413475298
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_33": 1695958772941646878
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_34": -6882894864367301954
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_35": 1693736317452966532
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_36": 1289213207112764909
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_37": -4953895971608878549
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_4": 7711936923218730033
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_5": -5367540198168939714
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_6": -152331099372833954
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_7": -3296774478528799207
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_8": 8407564169660754148
+      "SpeedUp \u2014 Mi\u1EC5n ph\xED_9": -2083901450152960828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: f0eeb1d924671164e85dc63ae769396f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2600754849835466963
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_0"
+  - first:
+      213: -9034288686027813616
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_1"
+  - first:
+      213: -4161868050980478714
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_2"
+  - first:
+      213: -422925326087055300
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_3"
+  - first:
+      213: -2581410471318404354
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_4"
+  - first:
+      213: 544150356308702719
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_5"
+  - first:
+      213: -1367784958174881386
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_6"
+  - first:
+      213: 2934785553947256303
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_7"
+  - first:
+      213: -6412201714605395032
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_8"
+  - first:
+      213: 291008927580447121
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_9"
+  - first:
+      213: -5765643195462391540
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_10"
+  - first:
+      213: -1141216512618918064
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_11"
+  - first:
+      213: 6194070299302554439
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_12"
+  - first:
+      213: -3463137452072260812
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_13"
+  - first:
+      213: -8434162032614306340
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_14"
+  - first:
+      213: -1134856545331962757
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_15"
+  - first:
+      213: 4425352237298140378
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_16"
+  - first:
+      213: 7971967138127839687
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_17"
+  - first:
+      213: 8200879161580155265
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_18"
+  - first:
+      213: 53127482942042652
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_19"
+  - first:
+      213: 3433727124573415659
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_20"
+  - first:
+      213: -6006343559820011285
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_21"
+  - first:
+      213: -3024846323996465278
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_22"
+  - first:
+      213: -3753972538234993681
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_23"
+  - first:
+      213: 5709779690793196145
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_24"
+  - first:
+      213: 3608379712470379036
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_25"
+  - first:
+      213: -6003695579282557316
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_26"
+  - first:
+      213: 6429044658610598368
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_27"
+  - first:
+      213: -5379275422633138154
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_28"
+  - first:
+      213: 8118744874574029668
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_29"
+  - first:
+      213: -1312547108453596118
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_30"
+  - first:
+      213: 276729418793711859
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_31"
+  - first:
+      213: -8494526220259622481
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_32"
+  - first:
+      213: -6985405247484236436
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_33"
+  - first:
+      213: -1147120685082023428
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_34"
+  - first:
+      213: -7329110802432387414
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_35"
+  - first:
+      213: -3329894594242073845
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_36"
+  - first:
+      213: 4722120937709156005
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_37"
+  - first:
+      213: 9087949399781872243
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_38"
+  - first:
+      213: 1946701230697002800
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_39"
+  - first:
+      213: 8825217977313151020
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_40"
+  - first:
+      213: 1703439069235790454
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_41"
+  - first:
+      213: 4418134168769716221
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_42"
+  - first:
+      213: -1461153071264715313
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_43"
+  - first:
+      213: 4666366341533561753
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_44"
+  - first:
+      213: -1270551319051798887
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_45"
+  - first:
+      213: -8793688119779065577
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_46"
+  - first:
+      213: -5292305353466883508
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_47"
+  - first:
+      213: 3414574539749441243
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_48"
+  - first:
+      213: -533576817148608755
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_49"
+  - first:
+      213: -8145736958126443655
+    second: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_50"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fbea35e3348ebd0800000000000000
+      internalID: -2600754849835466963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_1"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 91
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d4bf64e42cf9280800000000000000
+      internalID: -9034288686027813616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_2"
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 90
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 601e243ee031e36c0800000000000000
+      internalID: -4161868050980478714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_3"
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38901c18a7712af0800000000000000
+      internalID: -422925326087055300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_4"
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef2c79d6adcfc2cd0800000000000000
+      internalID: -2581410471318404354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_5"
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5be24bdd53d8700800000000000000
+      internalID: 544150356308702719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_6"
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6991ddec3d6a40de0800000000000000
+      internalID: -1367784958174881386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_7"
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 82
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe569f289e37ab820800000000000000
+      internalID: 2934785553947256303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_8"
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 90
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a37bcc83884307a0800000000000000
+      internalID: -6412201714605395032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_9"
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19166eae31fd90400800000000000000
+      internalID: 291008927580447121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_10"
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 89
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09e0d8bf025cffa0800000000000000
+      internalID: -5765643195462391540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_11"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 90
+        width: 38
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f0a81d0a59920f0800000000000000
+      internalID: -1141216512618918064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_12"
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74be9bf9e12c5f550800000000000000
+      internalID: 6194070299302554439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_13"
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ba1e8f5d670ffc0800000000000000
+      internalID: -3463137452072260812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_14"
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd00f34156d3fa80800000000000000
+      internalID: -8434162032614306340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_15"
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 75
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c16781cfd2040f0800000000000000
+      internalID: -1134856545331962757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_16"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 90
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4c22ec9620a6d30800000000000000
+      internalID: 4425352237298140378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_17"
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 89
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c18235ffdd12ae60800000000000000
+      internalID: 7971967138127839687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_18"
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18173e7b5206fc170800000000000000
+      internalID: 8200879161580155265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_19"
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 133
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12329c0a2fbcb000800000000000000
+      internalID: 53127482942042652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_20"
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be862db80ac07af20800000000000000
+      internalID: 3433727124573415659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_21"
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 90
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be819f5fa5e25aca0800000000000000
+      internalID: -6006343559820011285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_22"
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 90
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2876b0e6b469506d0800000000000000
+      internalID: -3024846323996465278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_23"
+      rect:
+        serializedVersion: 2
+        x: 1130
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe38ee9add537ebc0800000000000000
+      internalID: -3753972538234993681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_24"
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 133
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ad77780663d3f40800000000000000
+      internalID: 5709779690793196145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_25"
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ae5800b3a831230800000000000000
+      internalID: 3608379712470379036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_26"
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 75
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76b749fda69eaca0800000000000000
+      internalID: -6003695579282557316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_27"
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 89
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e17b91fd0e883950800000000000000
+      internalID: 6429044658610598368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_28"
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 89
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61866f4f089f855b0800000000000000
+      internalID: -5379275422633138154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_29"
+      rect:
+        serializedVersion: 2
+        x: 1342
+        y: 132
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463220fc2739ba070800000000000000
+      internalID: 8118744874574029668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_30"
+      rect:
+        serializedVersion: 2
+        x: 1396
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2448a9eb55e8cde0800000000000000
+      internalID: -1312547108453596118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_31"
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f87912b0f327d300800000000000000
+      internalID: 276729418793711859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_32"
+      rect:
+        serializedVersion: 2
+        x: 1455
+        y: 133
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa10f2a98616d1a80800000000000000
+      internalID: -8494526220259622481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_33"
+      rect:
+        serializedVersion: 2
+        x: 1487
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6d6d8b00fade0f90800000000000000
+      internalID: -6985405247484236436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_34"
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 89
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9ee2b80db9410f0800000000000000
+      internalID: -1147120685082023428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_35"
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 90
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa61a857e84c94a90800000000000000
+      internalID: -7329110802432387414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_36"
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 105
+        width: 61
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b25b25286d9c1d0800000000000000
+      internalID: -3329894594242073845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_37"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 16
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6b69659f7588140800000000000000
+      internalID: 4722120937709156005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_38"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37219be34d1ee1e70800000000000000
+      internalID: 9087949399781872243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_39"
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 16
+        width: 8
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037b28b8472140b10800000000000000
+      internalID: 1946701230697002800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_40"
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 16
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28442b0ef8797a70800000000000000
+      internalID: 8825217977313151020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_41"
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 17
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 672425aeec4d3a710800000000000000
+      internalID: 1703439069235790454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_42"
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffd8834e9d505d30800000000000000
+      internalID: 4418134168769716221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_43"
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdabc0f501f8bbe0800000000000000
+      internalID: -1461153071264715313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_44"
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99372f2d67342c040800000000000000
+      internalID: 4666366341533561753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_45"
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 7
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99673079e481e5ee0800000000000000
+      internalID: -1270551319051798887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_46"
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 16
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7110ffafe3b86f580800000000000000
+      internalID: -8793688119779065577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_47"
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4255b32254fd86b0800000000000000
+      internalID: -5292305353466883508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_48"
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 16
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdebbd4e371036f20800000000000000
+      internalID: 3414574539749441243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_49"
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f397936ba5898f0800000000000000
+      internalID: -533576817148608755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_50"
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9733a11056784fe80800000000000000
+      internalID: -8145736958126443655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_0": -2600754849835466963
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_1": -9034288686027813616
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_10": -5765643195462391540
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_11": -1141216512618918064
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_12": 6194070299302554439
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_13": -3463137452072260812
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_14": -8434162032614306340
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_15": -1134856545331962757
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_16": 4425352237298140378
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_17": 7971967138127839687
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_18": 8200879161580155265
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_19": 53127482942042652
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_2": -4161868050980478714
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_20": 3433727124573415659
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_21": -6006343559820011285
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_22": -3024846323996465278
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_23": -3753972538234993681
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_24": 5709779690793196145
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_25": 3608379712470379036
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_26": -6003695579282557316
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_27": 6429044658610598368
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_28": -5379275422633138154
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_29": 8118744874574029668
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_3": -422925326087055300
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_30": -1312547108453596118
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_31": 276729418793711859
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_32": -8494526220259622481
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_33": -6985405247484236436
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_34": -1147120685082023428
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_35": -7329110802432387414
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_36": -3329894594242073845
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_37": 4722120937709156005
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_38": 9087949399781872243
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_39": 1946701230697002800
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_4": -2581410471318404354
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_40": 8825217977313151020
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_41": 1703439069235790454
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_42": 4418134168769716221
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_43": -1461153071264715313
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_44": 4666366341533561753
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_45": -1270551319051798887
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_46": -8793688119779065577
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_47": -5292305353466883508
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_48": 3414574539749441243
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_49": -533576817148608755
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_5": 544150356308702719
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_50": -8145736958126443655
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_6": -1367784958174881386
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_7": 2934785553947256303
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_8": -6412201714605395032
+      "NotEnoughCoin \u2014 Kh\xF4ng \u0111\u1EE7 n\xE9n_9": 291008927580447121
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

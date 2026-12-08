@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5e399aff39c8c342a109353918bae6b, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: 
+  menuMusic: {fileID: 8300000, guid: 4c2dd67582e749c2a3d56440b5a3c8c9, type: 3}
+  loadingMusic: {fileID: 0}
+  gameMusic: {fileID: 8300000, guid: 4c2dd67582e749c2a3d56440b5a3c8c9, type: 3}
+  buttonClick: {fileID: 8300000, guid: 5f54cd89bca2422a9754140504c7888b, type: 3}
+  loadingComplete: {fileID: 0}
+  harvestCoin: {fileID: 8300000, guid: eda07275a12d439ca2221daef6b513e6, type: 3}
+  buildComplete: {fileID: 8300000, guid: c5933bdd24f646a0a3eec34965e27e28, type: 3}
+  levelUp: {fileID: 8300000, guid: acada8d0c21a48b1960a82ab5ef996e3, type: 3}
+  rewardReceive: {fileID: 8300000, guid: 2ed4a879547d4f9eae78d481db3c1582, type: 3}
+  musicVolume: 0.163
+  sfxVolume: 1
+  clickVolume: 0.598
+  harvestVolume: 0.517
+  buildCompleteVolume: 0.517
+  levelUpVolume: 0.497
+  rewardVolume: 0.51
+  musicCrossfade: 1
+  musicGroup: {fileID: 7982457727993590934, guid: 09d72f8fc06d7614780c56295bccb321, type: 2}
+  sfxGroup: {fileID: -6727015920980647337, guid: 09d72f8fc06d7614780c56295bccb321, type: 2}
+  uiGroup: {fileID: 3960761631919988345, guid: 09d72f8fc06d7614780c56295bccb321, type: 2}

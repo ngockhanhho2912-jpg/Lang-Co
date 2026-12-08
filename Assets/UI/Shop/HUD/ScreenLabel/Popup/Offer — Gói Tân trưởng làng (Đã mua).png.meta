@@ -1,0 +1,2223 @@
+fileFormatVersion: 2
+guid: 1f11c01d14642c64fa8f4b9fc62f21d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -417803460634429963
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_0"
+  - first:
+      213: 2770355198607319196
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_1"
+  - first:
+      213: 1880209585668897410
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_2"
+  - first:
+      213: -1498870713230842530
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_3"
+  - first:
+      213: -1385053540645407733
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_4"
+  - first:
+      213: -6876762251380620986
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_5"
+  - first:
+      213: 1284167698424935867
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_6"
+  - first:
+      213: -9109632776339909256
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_7"
+  - first:
+      213: -5179388639685268505
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_8"
+  - first:
+      213: 8219789613429207618
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_9"
+  - first:
+      213: 5797340837825725862
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_10"
+  - first:
+      213: -2896616090120041931
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_11"
+  - first:
+      213: 5887410086576867329
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_12"
+  - first:
+      213: 1136874314384292546
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_13"
+  - first:
+      213: 7198478307936567917
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_14"
+  - first:
+      213: 91612818923890705
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_15"
+  - first:
+      213: -1605720871971056443
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_16"
+  - first:
+      213: 4521226398208207297
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_17"
+  - first:
+      213: -8848863945315929039
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_18"
+  - first:
+      213: -4290365662035468359
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_19"
+  - first:
+      213: 4696736536377742002
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_20"
+  - first:
+      213: -5412944039535913993
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_21"
+  - first:
+      213: 1282213001100657569
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_22"
+  - first:
+      213: -4935561402447993753
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_23"
+  - first:
+      213: -8250225679222339109
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_24"
+  - first:
+      213: -3967969758018158950
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_25"
+  - first:
+      213: -8927608770826951614
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_26"
+  - first:
+      213: 6271865700501760558
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_27"
+  - first:
+      213: 5393492640727775941
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_28"
+  - first:
+      213: -2037779254471837430
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_29"
+  - first:
+      213: 5691617898524782429
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_30"
+  - first:
+      213: -6148443644884594780
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_31"
+  - first:
+      213: 2122657676228033636
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_32"
+  - first:
+      213: 6725552228539852582
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_33"
+  - first:
+      213: 7104126518358493687
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_34"
+  - first:
+      213: -1037663737974383786
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_35"
+  - first:
+      213: 4533167931435324156
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_36"
+  - first:
+      213: 4860685540349843946
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_37"
+  - first:
+      213: 6205014256050018708
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_38"
+  - first:
+      213: -8098306016473562948
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_39"
+  - first:
+      213: 1271058932141516526
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_40"
+  - first:
+      213: -6173799752073032738
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_41"
+  - first:
+      213: -3993056632547245318
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_42"
+  - first:
+      213: 1174610287660496843
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_43"
+  - first:
+      213: 5766565729591671435
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_44"
+  - first:
+      213: -1965678184134583390
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_45"
+  - first:
+      213: 4324990305402040943
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_46"
+  - first:
+      213: -4269610045446589659
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_47"
+  - first:
+      213: -1581593507659718920
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_48"
+  - first:
+      213: 7105653381135213102
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_49"
+  - first:
+      213: -6914427476551311270
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_50"
+  - first:
+      213: 256825271106474291
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_51"
+  - first:
+      213: 2857666665531271824
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_52"
+  - first:
+      213: 7291934375242689271
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_53"
+  - first:
+      213: 6652689886175281071
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_54"
+  - first:
+      213: -7369763705897531669
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_55"
+  - first:
+      213: 4725092923835511301
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_56"
+  - first:
+      213: -2071468231492155486
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_57"
+  - first:
+      213: 2861298054497384877
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_58"
+  - first:
+      213: -7647323850418360506
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_59"
+  - first:
+      213: 5541233729402385308
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_60"
+  - first:
+      213: -8186730431112779394
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_61"
+  - first:
+      213: -837085047362258245
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_62"
+  - first:
+      213: -3595844374842501086
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_63"
+  - first:
+      213: 2827620707107215502
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_64"
+  - first:
+      213: 4562564909056278031
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_65"
+  - first:
+      213: -7662235327007363967
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_66"
+  - first:
+      213: 8756347308444830861
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_67"
+  - first:
+      213: 6119119177506222105
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_68"
+  - first:
+      213: -4967219958917200660
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_69"
+  - first:
+      213: -4595429128811866262
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_70"
+  - first:
+      213: -3180681277982893660
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_71"
+  - first:
+      213: 4129523711687003252
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_72"
+  - first:
+      213: -8269145034844809274
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_73"
+  - first:
+      213: 4260011648059224283
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_74"
+  - first:
+      213: -2413359929945066828
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_75"
+  - first:
+      213: -7218064678280480687
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_76"
+  - first:
+      213: -2303146797827818956
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_77"
+  - first:
+      213: -5729372255401863922
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_78"
+  - first:
+      213: 1344680869679535902
+    second: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_79"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_0"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 89
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5b4f657f9a33af0800000000000000
+      internalID: -417803460634429963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_1"
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 89
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9065aa0067427620800000000000000
+      internalID: 2770355198607319196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_2"
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 90
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a341908a8d71a10800000000000000
+      internalID: 1880209585668897410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_3"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55a3a51701f23be0800000000000000
+      internalID: -1498870713230842530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_4"
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04fee2a42d47cce0800000000000000
+      internalID: -1385053540645407733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_5"
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64184a1ca25d090a0800000000000000
+      internalID: -6876762251380620986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_6"
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 82
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb536a8c7b742d110800000000000000
+      internalID: 1284167698424935867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_7"
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 89
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875110c3145149180800000000000000
+      internalID: -9109632776339909256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_8"
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 90
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebadd9497d1f18b0800000000000000
+      internalID: -5179388639685268505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_9"
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 90
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242b4e46a1f821270800000000000000
+      internalID: 8219789613429207618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_10"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5c770c6ca447050800000000000000
+      internalID: 5797340837825725862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_11"
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 89
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ac6b153072dc7d0800000000000000
+      internalID: -2896616090120041931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_12"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1084779e74844b150800000000000000
+      internalID: 5887410086576867329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_13"
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 133
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca342f5a2df6cf00800000000000000
+      internalID: 1136874314384292546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_14"
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 133
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d620ae3c1e126e360800000000000000
+      internalID: 7198478307936567917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_15"
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 90
+        width: 44
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118a4d89f59754100800000000000000
+      internalID: 91612818923890705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_16"
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c41cb9df5557b9e0800000000000000
+      internalID: -1605720871971056443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_17"
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 133
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9a156647f9ebe30800000000000000
+      internalID: 4521226398208207297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_18"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 90
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134bea10025823580800000000000000
+      internalID: -8848863945315929039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_19"
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 89
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf97d5692f8574c0800000000000000
+      internalID: -4290365662035468359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_20"
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 89
+        width: 55
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b2d466def82e2140800000000000000
+      internalID: 4696736536377742002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_21"
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 89
+        width: 53
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3d466331c51e4b0800000000000000
+      internalID: -5412944039535913993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_22"
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 133
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a30ef85ee55bc110800000000000000
+      internalID: 1282213001100657569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_23"
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 90
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76465ffdd0d518bb0800000000000000
+      internalID: -4935561402447993753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_24"
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 75
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd98521d47f418d80800000000000000
+      internalID: -8250225679222339109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_25"
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 90
+        width: 16
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9eb5dd3780fee8c0800000000000000
+      internalID: -3967969758018158950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_26"
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244a2399f13ca1480800000000000000
+      internalID: -8927608770826951614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_27"
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 133
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a2d55ff942a0750800000000000000
+      internalID: 6271865700501760558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_28"
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca33451bf889da40800000000000000
+      internalID: 5393492640727775941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_29"
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 75
+        width: 41
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09bb8e809a58b3e0800000000000000
+      internalID: -2037779254471837430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_30"
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 80
+        width: 23
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f23deb250bcfe40800000000000000
+      internalID: 5691617898524782429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_31"
+      rect:
+        serializedVersion: 2
+        x: 1446
+        y: 89
+        width: 55
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af4521b4175caaa0800000000000000
+      internalID: -6148443644884594780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_32"
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cf35309e1357d10800000000000000
+      internalID: 2122657676228033636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_33"
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 134
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 627647c4e16f55d50800000000000000
+      internalID: 6725552228539852582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_34"
+      rect:
+        serializedVersion: 2
+        x: 1564
+        y: 90
+        width: 63
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9c03edd6de69260800000000000000
+      internalID: 7104126518358493687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_35"
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b9bbdf35a7991f0800000000000000
+      internalID: -1037663737974383786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_36"
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 80
+        width: 24
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf21564473c09ee30800000000000000
+      internalID: 4533167931435324156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_37"
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 89
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae91e65febf947340800000000000000
+      internalID: 4860685540349843946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_38"
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499981e1793ac1650800000000000000
+      internalID: 6205014256050018708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_39"
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 90
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb04fada5990d9f80800000000000000
+      internalID: -8098306016473562948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_40"
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 105
+        width: 61
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6e1ea4d55b3a110800000000000000
+      internalID: 1271058932141516526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_41"
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 90
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbca4fe5d1425aa0800000000000000
+      internalID: -6173799752073032738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_42"
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 90
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af201091620d598c0800000000000000
+      internalID: -3993056632547245318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_43"
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7f58155dd0d4010800000000000000
+      internalID: 1174610287660496843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_44"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ab04e7af4f60050800000000000000
+      internalID: 5766565729591671435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_45"
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab5ceb2b1288b4e0800000000000000
+      internalID: -1965678184134583390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_46"
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f623f7a94c3750c30800000000000000
+      internalID: 4324990305402040943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_47"
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 16
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52377b7f84c4fb4c0800000000000000
+      internalID: -4269610045446589659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_48"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fed0ec951d0d0ae0800000000000000
+      internalID: -1581593507659718920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_49"
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 16
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e222e9f4a1a5c9260800000000000000
+      internalID: 7105653381135213102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_50"
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5065f228d40b00a0800000000000000
+      internalID: -6914427476551311270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_51"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33115ad293d609300800000000000000
+      internalID: 256825271106474291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_52"
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 16
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a677511b878a720800000000000000
+      internalID: 2857666665531271824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_53"
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 16
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7faecc11ea7223560800000000000000
+      internalID: 7291934375242689271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_54"
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafbf4a343a135c50800000000000000
+      internalID: 6652689886175281071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_55"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 16
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be64967c4f659b990800000000000000
+      internalID: -7369763705897531669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_56"
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5027de7caf6e29140800000000000000
+      internalID: 4725092923835511301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_57"
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 7
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7476a5e9aa043e0800000000000000
+      internalID: -2071468231492155486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_58"
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 17
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da935d6bb6f55b720800000000000000
+      internalID: 2861298054497384877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_59"
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64fe07da97f3fd590800000000000000
+      internalID: -7647323850418360506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_60"
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93317ad7ba66ec40800000000000000
+      internalID: 5541233729402385308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_61"
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 7
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7964ad4c04e26e80800000000000000
+      internalID: -8186730431112779394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_62"
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 26
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba7e21a5931264f0800000000000000
+      internalID: -837085047362258245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_63"
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2281de9b79ef81ec0800000000000000
+      internalID: -3595844374842501086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_64"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 16
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e881aae3d0abd3720800000000000000
+      internalID: 2827620707107215502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_65"
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e36fc7c9c715f30800000000000000
+      internalID: 4562564909056278031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_66"
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 16
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ce64cf0954aa590800000000000000
+      internalID: -7662235327007363967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_67"
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c4dc1eb7bc48970800000000000000
+      internalID: 8756347308444830861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_68"
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910f981b87a7be450800000000000000
+      internalID: 6119119177506222105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_69"
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4828bc3c3e01bb0800000000000000
+      internalID: -4967219958917200660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_70"
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a679fa21e81c930c0800000000000000
+      internalID: -4595429128811866262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_71"
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 16
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9181aca33fbd3d0800000000000000
+      internalID: -3180681277982893660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_72"
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c08a6cfe30f4930800000000000000
+      internalID: 4129523711687003252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_73"
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 16
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c7d3e117681e3d80800000000000000
+      internalID: -8269145034844809274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_74"
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd0b89df50a9e1b30800000000000000
+      internalID: 4260011648059224283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_75"
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 16
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b276742ee5028ed0800000000000000
+      internalID: -2413359929945066828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_76"
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1583c450b6844db90800000000000000
+      internalID: -7218064678280480687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_77"
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 16
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43af4e1a0349900e0800000000000000
+      internalID: -2303146797827818956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_78"
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e051bca0a4e2d70b0800000000000000
+      internalID: -5729372255401863922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_79"
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e171385602449a210800000000000000
+      internalID: 1344680869679535902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_0": -417803460634429963
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_1": 2770355198607319196
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_10": 5797340837825725862
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_11": -2896616090120041931
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_12": 5887410086576867329
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_13": 1136874314384292546
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_14": 7198478307936567917
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_15": 91612818923890705
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_16": -1605720871971056443
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_17": 4521226398208207297
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_18": -8848863945315929039
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_19": -4290365662035468359
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_2": 1880209585668897410
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_20": 4696736536377742002
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_21": -5412944039535913993
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_22": 1282213001100657569
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_23": -4935561402447993753
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_24": -8250225679222339109
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_25": -3967969758018158950
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_26": -8927608770826951614
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_27": 6271865700501760558
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_28": 5393492640727775941
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_29": -2037779254471837430
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_3": -1498870713230842530
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_30": 5691617898524782429
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_31": -6148443644884594780
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_32": 2122657676228033636
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_33": 6725552228539852582
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_34": 7104126518358493687
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_35": -1037663737974383786
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_36": 4533167931435324156
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_37": 4860685540349843946
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_38": 6205014256050018708
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_39": -8098306016473562948
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_4": -1385053540645407733
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_40": 1271058932141516526
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_41": -6173799752073032738
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_42": -3993056632547245318
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_43": 1174610287660496843
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_44": 5766565729591671435
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_45": -1965678184134583390
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_46": 4324990305402040943
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_47": -4269610045446589659
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_48": -1581593507659718920
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_49": 7105653381135213102
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_5": -6876762251380620986
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_50": -6914427476551311270
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_51": 256825271106474291
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_52": 2857666665531271824
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_53": 7291934375242689271
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_54": 6652689886175281071
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_55": -7369763705897531669
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_56": 4725092923835511301
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_57": -2071468231492155486
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_58": 2861298054497384877
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_59": -7647323850418360506
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_6": 1284167698424935867
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_60": 5541233729402385308
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_61": -8186730431112779394
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_62": -837085047362258245
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_63": -3595844374842501086
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_64": 2827620707107215502
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_65": 4562564909056278031
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_66": -7662235327007363967
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_67": 8756347308444830861
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_68": 6119119177506222105
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_69": -4967219958917200660
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_7": -9109632776339909256
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_70": -4595429128811866262
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_71": -3180681277982893660
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_72": 4129523711687003252
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_73": -8269145034844809274
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_74": 4260011648059224283
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_75": -2413359929945066828
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_76": -7218064678280480687
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_77": -2303146797827818956
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_78": -5729372255401863922
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_79": 1344680869679535902
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_8": -5179388639685268505
+      "Offer \u2014 G\xF3i T\xE2n tr\u01B0\u1EDFng l\xE0ng (\u0110\xE3 mua)_9": 8219789613429207618
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

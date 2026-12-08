@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ca61613b87e5c4e9b45976596bb773, type: 3}
+  m_Name: 30_ket_thuc
+  m_EditorClassIdentifier: 
+  id: ket_thuc
+  text: "B\u1EA1n h\u1ECDc xong r\u1ED3i! T\xF4i t\u1EB7ng b\u1EA1n {coins} xu v\xE0
+    {gold} n\xE9n v\xE0ng. C\u1EE9 x\xE2y l\xE0ng th\u1EADt \u0111\u1EB9p nh\xE9,
+    mu\u1ED1n xem l\u1EA1i th\xEC v\xE0o C\xE0i \u0111\u1EB7t."
+  dialog: 0
+  target: 0
+  param: 
+  amount: 0
+  done: 0
+  blockInput: 1
+  noDim: 0
+  action: 0
+  skip: 0
+  skipId: 
+  needs: 0
+  rewindTo: 
+  checkpoint: 1

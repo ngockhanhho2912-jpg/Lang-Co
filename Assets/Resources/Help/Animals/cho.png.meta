@@ -1,0 +1,975 @@
+fileFormatVersion: 2
+guid: 419d9d1e9abf3b946bdcaa0471e8d90b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7526799752253672844
+    second: cho_0
+  - first:
+      213: -6718956300553158573
+    second: cho_1
+  - first:
+      213: 4403810028909759226
+    second: cho_2
+  - first:
+      213: -2586829431429893831
+    second: cho_3
+  - first:
+      213: -7305208912956947025
+    second: cho_4
+  - first:
+      213: -7953270852149538912
+    second: cho_5
+  - first:
+      213: 7566726473698049568
+    second: cho_6
+  - first:
+      213: 1455478926440450971
+    second: cho_7
+  - first:
+      213: -1206899940150261975
+    second: cho_8
+  - first:
+      213: -8791491045016264975
+    second: cho_9
+  - first:
+      213: -3582989071023712601
+    second: cho_10
+  - first:
+      213: 2495341393574362474
+    second: cho_11
+  - first:
+      213: 9064096505290050816
+    second: cho_12
+  - first:
+      213: 4551071148870446606
+    second: cho_13
+  - first:
+      213: -2778154381277010928
+    second: cho_14
+  - first:
+      213: 2291451132673947938
+    second: cho_15
+  - first:
+      213: -4313665913363874859
+    second: cho_16
+  - first:
+      213: 243575054294040498
+    second: cho_17
+  - first:
+      213: 3983313155892186407
+    second: cho_18
+  - first:
+      213: 837820617044445903
+    second: cho_19
+  - first:
+      213: -7621413557836352484
+    second: cho_20
+  - first:
+      213: 1268193887527156202
+    second: cho_21
+  - first:
+      213: -9162686439508271958
+    second: cho_22
+  - first:
+      213: 7146472836075525002
+    second: cho_23
+  - first:
+      213: 7436787235005923288
+    second: cho_24
+  - first:
+      213: -3617157582488447667
+    second: cho_25
+  - first:
+      213: -9158148449861177392
+    second: cho_26
+  - first:
+      213: -4346229419387817140
+    second: cho_27
+  - first:
+      213: 1872006801943453079
+    second: cho_28
+  - first:
+      213: -8622465642788305419
+    second: cho_29
+  - first:
+      213: 1181362240846313893
+    second: cho_30
+  - first:
+      213: 5160688518122046610
+    second: cho_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cho_0
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 2536
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d0498fe70947860800000000000000
+      internalID: 7526799752253672844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_1
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 2990
+        height: 3243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350082cd7d871c2a0800000000000000
+      internalID: -6718956300553158573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_2
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 2524
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa087f83e97d1d30800000000000000
+      internalID: 4403810028909759226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_3
+      rect:
+        serializedVersion: 2
+        x: 3325
+        y: 2084
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9317815765cb91cd0800000000000000
+      internalID: -2586829431429893831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_4
+      rect:
+        serializedVersion: 2
+        x: 3342
+        y: 2080
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa50f25c23fae9a90800000000000000
+      internalID: -7305208912956947025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_5
+      rect:
+        serializedVersion: 2
+        x: 3301
+        y: 2015
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af88275c4e40a190800000000000000
+      internalID: -7953270852149538912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_6
+      rect:
+        serializedVersion: 2
+        x: 3333
+        y: 1782
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ef05933a9620960800000000000000
+      internalID: 7566726473698049568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_7
+      rect:
+        serializedVersion: 2
+        x: 3350
+        y: 1797
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9bcc844f56e23410800000000000000
+      internalID: 1455478926440450971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_8
+      rect:
+        serializedVersion: 2
+        x: 3325
+        y: 1782
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92747eb16ea304fe0800000000000000
+      internalID: -1206899940150261975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_9
+      rect:
+        serializedVersion: 2
+        x: 3317
+        y: 1773
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fe17cf49795ef580800000000000000
+      internalID: -8791491045016264975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_10
+      rect:
+        serializedVersion: 2
+        x: 3325
+        y: 1765
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a656836c6aa64ec0800000000000000
+      internalID: -3582989071023712601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_11
+      rect:
+        serializedVersion: 2
+        x: 3350
+        y: 1773
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6df35dc6cb31a220800000000000000
+      internalID: 2495341393574362474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1201
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d4ca77fb32acd70800000000000000
+      internalID: 9064096505290050816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_13
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1197
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ea3f7e817a82f30800000000000000
+      internalID: 4551071148870446606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1192
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014e9cc3f430279d0800000000000000
+      internalID: -2778154381277010928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_15
+      rect:
+        serializedVersion: 2
+        x: 3317
+        y: 1055
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229723f1aaedccf10800000000000000
+      internalID: 2291451132673947938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_16
+      rect:
+        serializedVersion: 2
+        x: 3293
+        y: 1039
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db3c32e4b7c224c0800000000000000
+      internalID: -4313665913363874859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_17
+      rect:
+        serializedVersion: 2
+        x: 3302
+        y: 1039
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bfb75ba83a516300800000000000000
+      internalID: 243575054294040498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 991
+        width: 5
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d0816f532974730800000000000000
+      internalID: 3983313155892186407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_19
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 999
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcace68896980ab00800000000000000
+      internalID: 837820617044445903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 983
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1471d6cfbc4b3690800000000000000
+      internalID: -7621413557836352484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_21
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 983
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9b06c1f97899110800000000000000
+      internalID: 1268193887527156202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 975
+        width: 5
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac12d0ba3997d080800000000000000
+      internalID: -9162686439508271958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 966
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8392474e2f5d2360800000000000000
+      internalID: 7146472836075525002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_24
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 636
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dfffa4a696c43760800000000000000
+      internalID: 7436787235005923288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_25
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 580
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d455a2fd7564dcdc0800000000000000
+      internalID: -3617157582488447667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_26
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 628
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfeabdb188b7e080800000000000000
+      internalID: -9158148449861177392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_27
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 628
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c437901de571fa3c0800000000000000
+      internalID: -4346229419387817140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_28
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 612
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79d54fe9444baf910800000000000000
+      internalID: 1872006801943453079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_29
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 592
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5c7918e29d65880800000000000000
+      internalID: -8622465642788305419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 475
+        width: 5
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a934bce2ba056010800000000000000
+      internalID: 1181362240846313893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cho_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 466
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2940a1f5dd27e9740800000000000000
+      internalID: 5160688518122046610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      cho_0: 7526799752253672844
+      cho_1: -6718956300553158573
+      cho_10: -3582989071023712601
+      cho_11: 2495341393574362474
+      cho_12: 9064096505290050816
+      cho_13: 4551071148870446606
+      cho_14: -2778154381277010928
+      cho_15: 2291451132673947938
+      cho_16: -4313665913363874859
+      cho_17: 243575054294040498
+      cho_18: 3983313155892186407
+      cho_19: 837820617044445903
+      cho_2: 4403810028909759226
+      cho_20: -7621413557836352484
+      cho_21: 1268193887527156202
+      cho_22: -9162686439508271958
+      cho_23: 7146472836075525002
+      cho_24: 7436787235005923288
+      cho_25: -3617157582488447667
+      cho_26: -9158148449861177392
+      cho_27: -4346229419387817140
+      cho_28: 1872006801943453079
+      cho_29: -8622465642788305419
+      cho_3: -2586829431429893831
+      cho_30: 1181362240846313893
+      cho_31: 5160688518122046610
+      cho_4: -7305208912956947025
+      cho_5: -7953270852149538912
+      cho_6: 7566726473698049568
+      cho_7: 1455478926440450971
+      cho_8: -1206899940150261975
+      cho_9: -8791491045016264975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

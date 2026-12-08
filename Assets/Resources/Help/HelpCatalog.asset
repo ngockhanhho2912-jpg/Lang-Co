@@ -1,0 +1,766 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 551aa30b3af447f4ca138385b4ccc1d6, type: 3}
+  m_Name: HelpCatalog
+  m_EditorClassIdentifier: 
+  quests:
+  - id: HELP_01
+    level: 3
+    title: "S\u1EA1p v\u1EAFng kh\xE1ch"
+    character: "ch\u1ECB b\xE1n rau"
+    request: "Rau s\xE1ng nay t\u01B0\u01A1i r\xF3i m\xE0 ch\u01B0a ai gh\xE9. G\u1ECDi
+      gi\xFAp t\xF4i v\xE0i ng\u01B0\u1EDDi ra s\u1EA1p v\u1EDBi!"
+    guide: "K\xE9o 2 c\u01B0 d\xE2n v\xE0o S\u1EA1p rau t\u01B0\u01A1i. K\xE9o \u0111\u01B0\u1EE3c
+      c\u1EA3 ng\u01B0\u1EDDi do nhi\u1EC7m v\u1EE5 \u0111\u1EB7t ra l\u1EABn d\xE2n
+      l\xE0ng \u0111ang \u0111i d\u1EA1o tr\xEAn \u0111\u01B0\u1EDDng."
+    actions: 06000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 25
+    rare: 0
+  - id: HELP_02
+    level: 3
+    title: "B\xF3ng m\xE1t"
+    character: "\xF4ng c\u1EE5"
+    request: "Tr\u01B0a n\u1EAFng qu\xE1, t\xF4i ch\u1EC9 \u01B0\u1EDBc c\xF3 g\u1ED1c
+      c\xE2y m\xE0 ng\u1ED3i."
+    guide: "Tr\u1ED3ng 1 c\xE2y b\u1EA5t k\u1EF3 k\u1EC1 Nh\xE0 tranh s\xE2n ph\u01A1i
+      c\u1EE7a \xF4ng c\u1EE5."
+    actions: 02000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 25
+    rare: 0
+  - id: HELP_03
+    level: 3
+    title: "G\xE0 m\u1ED5 th\xF3c"
+    character: "b\xE1c n\xF4ng d\xE2n"
+    request: "Th\xF3c v\u1EEBa ph\u01A1i ra s\xE2n l\xE0 g\xE0 k\xE9o \u0111\u1EBFn
+      m\u1ED5. \u0110u\u1ED5i gi\xFAp t\xF4i!"
+    guide: "Ch\u1EA1m 3 con g\xE0 tr\xEAn s\xE2n ph\u01A1i trong 15 gi\xE2y."
+    actions: 05000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 25
+    rare: 0
+  - id: HELP_04
+    level: 3
+    title: "Qu\xEAn nh\xE0"
+    character: "b\xE0 c\u1EE5"
+    request: "\u0110i ch\u1EE3 v\u1EC1 qu\xEAn m\u1EA5t nh\xE0 m\xECnh r\u1ED3i.
+      Nh\xE0 t\xF4i m\xE1i tranh, c\xF3 \u0111\u1EE5n r\u01A1m to tr\u01B0\u1EDBc
+      s\xE2n."
+    guide: "Ch\u1EA1m v\xE0o \u0111\xFAng Nh\xE0 tranh \u0111\u1EE5n r\u01A1m."
+    actions: 01000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 25
+    rare: 0
+  - id: HELP_05
+    level: 4
+    title: "G\xE0 x\u1ED5ng chu\u1ED3ng"
+    character: "ch\u1ECB nu\xF4i g\xE0"
+    request: "C\u1EEDa chu\u1ED3ng m\u1EDF, g\xE0 ch\u1EA1y h\u1EBFt ra \u0111\u01B0\u1EDDng
+      r\u1ED3i!"
+    guide: "Ch\u1EA1m 5 con g\xE0 trong 20 gi\xE2y \u0111\u1EC3 l\xF9a v\u1EC1 Nh\xE0
+      tranh chu\u1ED3ng g\xE0."
+    actions: 05000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 55
+    rare: 0
+  - id: HELP_06
+    level: 4
+    title: "Thuy\u1EC1n gi\u1EA5y"
+    character: "c\u1EADu b\xE9"
+    request: "Em g\u1EA5p \u0111\u01B0\u1EE3c thuy\u1EC1n gi\u1EA5y r\u1ED3i m\xE0
+      l\xE0ng ch\u01B0a c\xF3 ch\u1ED7 th\u1EA3."
+    guide: "\u0110\xE0o 5 \xF4 su\u1ED1i li\u1EC1n m\u1EA1ch \u1EDF b\u1EA5t k\u1EF3
+      \u0111\xE2u."
+    actions: 03000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 35
+    rare: 0
+  - id: HELP_07
+    level: 4
+    title: "B\xF2 l\u1EA1c"
+    character: "con b\xF2"
+    request: "\u1EE4m b\xF2\u2026 T\xF4i b\u1ECB l\u1EA1c r\u1ED3i. Nh\xE0 t\xF4i
+      l\xE0 nh\xE0 tranh c\xF3 gi\xE0n b\u1EA7u tr\u01B0\u1EDBc c\u1EEDa."
+    guide: "B\u1EA1n h\xE3y v\u1EBD \u0111\u01B0\u1EDDng gi\xFAp ch\xFA b\xF2 v\u1EC1
+      nh\xE0 nh\xE9. L\u01B0u \xFD ph\u1EA3i v\u1EBD tr\xEAn \u0111\u01B0\u1EDDng
+      \u0111\xE3 \u0111\u01B0\u1EE3c x\xE2y."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 55
+    rare: 0
+  - id: HELP_08
+    level: 4
+    title: "G\xE1nh n\u1EB7ng"
+    character: "anh g\xE1nh rau"
+    request: "G\xE1nh n\u1EB7ng tr\u0129u vai, ch\u1EC9 t\xF4i \u0111\u01B0\u1EDDng
+      ng\u1EAFn nh\u1EA5t ra S\u1EA1p rau c\u1EE7 v\u1EDBi."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng t\u1EDBi S\u1EA1p rau c\u1EE7. \u0110\u01B0\u1EDDng
+      ng\u1EAFn nh\u1EA5t \u0111\u01B0\u1EE3c th\u01B0\u1EDFng \u0111\u1EE7; d\xE0i
+      h\u01A1n 50% ch\u1EC9 \u0111\u01B0\u1EE3c 80% th\u01B0\u1EDFng."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 55
+    rare: 0
+  - id: HELP_09
+    level: 5
+    title: "V\u01B0\u1EDDn tr\u1ED1ng"
+    character: "c\xF4 d\xE2u m\u1EDBi"
+    request: "Nh\xE0 ng\xF3i m\u1EDBi \u0111\u1EB9p th\u1EBF m\xE0 v\u01B0\u1EDDn
+      tr\u1ED1ng tr\u01A1n."
+    guide: "Tr\u1ED3ng 2 c\xE2y k\u1EC1 Nh\xE0 ng\xF3i v\u01B0\u1EDDn rau."
+    actions: 02000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 45
+    rare: 0
+  - id: HELP_10
+    level: 5
+    title: "Th\u01B0 l\xE0ng"
+    character: "b\xE1c \u0111\u01B0a th\u01B0"
+    request: "Hai l\xE1 th\u01B0, hai nh\xE0, m\xE0 nh\xE0 n\xE0o tr\xF4ng c\u0169ng
+      gi\u1ED1ng nh\xE0 n\xE0o\u2026"
+    guide: "\u0110\u1ECDc m\xF4 t\u1EA3 tr\xEAn th\u01B0 r\u1ED3i ch\u1EA1m \u0111\xFAng
+      2 nh\xE0 (v\xED d\u1EE5: nh\xE0 tranh ba gian, nh\xE0 ng\xF3i t\u01B0\u1EDDng
+      hoa)."
+    actions: 01000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 70
+    rare: 0
+  - id: HELP_11
+    level: 5
+    title: "Th\u0103m l\xE0ng"
+    character: "kh\xE1ch ph\u01B0\u01A1ng xa"
+    request: "Nghe n\xF3i l\xE0ng m\u1EDBi d\u1EF1ng c\u1ED5ng, cho t\xF4i v\xE0o
+      xem ch\u1EE3 v\u1EDBi."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng t\u1EEB C\u1ED5ng l\xE0ng t\u1EDBi m\u1ED9t
+      s\u1EA1p b\u1EA5t k\u1EF3."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 70
+    rare: 0
+  - id: HELP_12
+    level: 5
+    title: "Tr\xE2u kh\xE1t"
+    character: "con tr\xE2u"
+    request: "\u1EE4c\u2026 h\u1ECDng t\xF4i kh\xF4 nh\u01B0 r\u01A1m ph\u01A1i ba
+      n\u1EAFng."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng cho tr\xE2u t\u1EDBi m\u1ED9t \xF4 k\u1EC1
+      su\u1ED1i."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 70
+    rare: 0
+  - id: HELP_13
+    level: 5
+    title: "S\xE2n chum"
+    character: "\xF4ng th\u1EE3 chum"
+    request: "Chum m\u1EDBi nung, \u0111\u1EB7t xu\u1ED1ng \u0111\u1EA5t l\xE0 l\u1EA5m
+      b\xF9n."
+    guide: "L\xE1t 4 \xF4 g\u1EA1ch k\u1EC1 Chum."
+    actions: 04000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 45
+    rare: 0
+  - id: HELP_14
+    level: 6
+    title: "H\xF3ng m\xE1t"
+    character: "c\xF4 g\xE1i"
+    request: "Ph\u01A1i th\xF3c c\u1EA3 bu\u1ED5i, n\u1EAFng mu\u1ED1n x\u1EC9u."
+    guide: "Tr\u1ED3ng 2 c\xE2y k\u1EC1 Nh\xE0 ng\xF3i ph\u01A1i th\xF3c."
+    actions: 02000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 55
+    rare: 0
+  - id: HELP_15
+    level: 6
+    title: "V\u1ECBt l\u1EA1c"
+    character: "con v\u1ECBt"
+    request: "Qu\u1EA1c qu\u1EA1c! M\u1EA3i \u0111u\u1ED5i c\xE0o c\xE0o, gi\u1EDD
+      kh\xF4ng th\u1EA5y Ao l\xE0ng \u0111\xE2u."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng cho v\u1ECBt v\u1EC1 Ao l\xE0ng."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 85
+    rare: 0
+  - id: HELP_16
+    level: 6
+    title: "\u0110\u01B0\u1EDDng ra ao"
+    character: "b\xE0 b\xE1n t\u01B0\u01A1ng"
+    request: "Ra Ao l\xE0ng r\u1EEDa v\u1EA1i m\xE0 \u0111\u01B0\u1EDDng l\u1EA7y,
+      tr\u01B0\u1EE3t ch\xE2n m\u1EA5y l\u1EA7n."
+    guide: "L\xE1t \u0111\u01B0\u1EDDng g\u1EA1ch li\u1EC1n m\u1EA1ch t\u1EEB Nh\xE0
+      ng\xF3i c\xF3 v\u1EA1i t\u01B0\u01A1ng t\u1EDBi Ao l\xE0ng, t\u1ED1i thi\u1EC3u
+      6 \xF4."
+    actions: 04000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 85
+    rare: 0
+  - id: HELP_17
+    level: 6
+    title: "Ng\u1EE7 qu\xEAn"
+    character: "\xF4ng c\u1EE5"
+    request: "\u01A0, t\u1ED1i r\u1ED3i \xE0? Ng\u1ED3i h\xFAt \u0111i\u1EBFu c\xE0y
+      ng\u1EE7 qu\xEAn m\u1EA5t. Nh\xE0 t\xF4i l\xE0 nh\xE0 ng\xF3i t\u01B0\u1EDDng
+      hoa."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng t\u1EEB \u0110i\u1EBFu c\xE0y v\u1EC1 Nh\xE0
+      ng\xF3i t\u01B0\u1EDDng hoa."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 85
+    rare: 0
+  - id: HELP_18
+    level: 6
+    title: "Tr\u1ED1n t\xECm"
+    character: "l\u0169 tr\u1EBB"
+    request: "Em \u0111\u1EBFm \u0111\u1EBFn m\u01B0\u1EDDi r\u1ED3i m\xE0 ch\u1EB3ng
+      th\u1EA5y b\u1EA1n n\xE0o\u2026"
+    guide: "T\xECm v\xE0 ch\u1EA1m 3 \u0111\u1EE9a tr\u1EBB \u0111ang n\u1EA5p sau
+      nh\xE0 ho\u1EB7c c\xE2y trong 30 gi\xE2y."
+    actions: 05000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 85
+    rare: 0
+  - id: HELP_19
+    level: 6
+    title: "G\xE1nh n\u01B0\u1EDBc"
+    character: "b\xE1c g\xE1nh n\u01B0\u1EDBc"
+    request: "Gi\u1EBFng xa qu\xE1, g\xE1nh v\u1EC1 t\u1EDBi nh\xE0 n\u01B0\u1EDBc
+      s\xF3ng m\u1EA5t m\u1ED9t n\u1EEDa."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng t\u1EEB Gi\u1EBFng l\xE0ng v\u1EC1 Nh\xE0
+      ng\xF3i ch\u1EEF L."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 85
+    rare: 0
+  - id: HELP_20
+    level: 7
+    title: "Qu\xE1n v\u1EAFng"
+    character: "ch\u1EE7 h\xE0ng r\u01B0\u1EE3u"
+    request: "\u1EBE t\u1EEB s\xE1ng, \u0111\u1EBFn con ru\u1ED3i c\u0169ng kh\xF4ng
+      gh\xE9."
+    guide: "K\xE9o 3 c\u01B0 d\xE2n v\xE0o H\xE0ng r\u01B0\u1EE3u. K\xE9o \u0111\u01B0\u1EE3c
+      c\u1EA3 ng\u01B0\u1EDDi do nhi\u1EC7m v\u1EE5 \u0111\u1EB7t ra l\u1EABn d\xE2n
+      l\xE0ng \u0111ang \u0111i d\u1EA1o tr\xEAn \u0111\u01B0\u1EDDng."
+    actions: 06000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 70
+    rare: 0
+  - id: HELP_21
+    level: 7
+    title: "Nh\xE0 d\u1ED9t"
+    character: "ch\u1EE7 nh\xE0"
+    request: "M\u01B0a t\u1ED1i qua d\u1ED9t \u01B0\u1EDBt h\u1EBFt chi\u1EBFu r\u1ED3i."
+    guide: "N\xE2ng c\u1EA5p ng\xF4i nh\xE0 n\xE0y l\xEAn 1 c\u1EA5p, \u0111\u01B0\u1EE3c
+      gi\u1EA3m 20% gi\xE1."
+    actions: 07000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 100
+    rare: 0
+  - id: HELP_22
+    level: 7
+    title: "Tr\xE2u v\u1EC1 chu\u1ED3ng"
+    character: "con tr\xE2u"
+    request: "\u0102n c\u1ECF no r\u1ED3i, m\xE0 qu\xEAn m\u1EA5t \u0111\u01B0\u1EDDng
+      v\u1EC1 chu\u1ED3ng."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng cho tr\xE2u v\u1EC1 Nh\xE0 ng\xF3i chu\u1ED3ng
+      tr\xE2u."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 100
+    rare: 0
+  - id: HELP_23
+    level: 7
+    title: "S\u1ED5ng l\u1ED3ng"
+    character: "ch\u1EE7 h\xE0ng gia c\u1EA7m"
+    request: "L\u1ED3ng bung n\u1EAFp, g\xE0 v\u1ECBt ch\u1EA1y t\xE1n lo\u1EA1n
+      kh\u1EAFp ch\u1EE3!"
+    guide: "Ch\u1EA1m 6 con g\xE0 v\u1ECBt trong 20 gi\xE2y."
+    actions: 05000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 100
+    rare: 0
+  - id: HELP_24
+    level: 7
+    title: "B\u1EA1n gi\xE0"
+    character: "\xF4ng l\xE3o"
+    request: "L\xE2u r\u1ED3i ch\u01B0a sang \u0111\xE1nh c\u1EDD v\u1EDBi \xF4ng
+      b\u1EA1n \u1EDF nh\xE0 ng\xF3i ch\u1EEF L."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng n\u1ED1i nh\xE0 \xF4ng l\xE3o v\u1EDBi Nh\xE0
+      ng\xF3i ch\u1EEF L."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 100
+    rare: 0
+  - id: HELP_25
+    level: 7
+    title: "M\xE8o k\u1EB9t c\xE2y"
+    character: "con m\xE8o"
+    request: "Meo\u2026 (n\xF3 leo l\xEAn \u0111\u01B0\u1EE3c m\xE0 kh\xF4ng xu\u1ED1ng
+      \u0111\u01B0\u1EE3c)."
+    guide: "Ch\u1EA1m v\xE0o c\xE2y c\xF3 m\xE8o 5 l\u1EA7n \u0111\u1EC3 m\xE8o nh\u1EA3y
+      xu\u1ED1ng."
+    actions: 05000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 70
+    rare: 0
+  - id: HELP_26
+    level: 8
+    title: "\u0110i l\u1EC5 Mi\u1EBFu"
+    character: "b\xE0 c\u1EE5"
+    request: "M\u1ED3ng m\u1ED9t r\u1ED3i, t\xF4i ra Mi\u1EBFu th\u1EAFp n\xE9n h\u01B0\u01A1ng.
+      \u0110\u01B0\u1EDDng n\xE0o g\u1EA7n nh\u1EA5t h\u1EA3 ch\xE1u?"
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng ng\u1EAFn nh\u1EA5t t\u1EEB nh\xE0 b\xE0
+      t\u1EDBi Mi\u1EBFu."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 125
+    rare: 0
+  - id: HELP_27
+    level: 8
+    title: "V\u1EA3i bay"
+    character: "c\xF4 b\xE1n v\u1EA3i"
+    request: "Gi\xF3 to qu\xE1, v\u1EA3i ph\u01A1i bay kh\u1EAFp l\xE0ng r\u1ED3i!"
+    guide: "Ch\u1EA1m 5 t\u1EA5m v\u1EA3i \u0111ang bay trong 20 gi\xE2y."
+    actions: 05000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 125
+    rare: 0
+  - id: HELP_28
+    level: 8
+    title: "V\u01B0\u1EDDn c\xE2y tr\xE1i"
+    character: "ch\u1EE7 nh\xE0 v\u01B0\u1EDDn"
+    request: "G\u1ECDi l\xE0 nh\xE0 v\u01B0\u1EDDn c\xE2y tr\xE1i m\xE0 ch\u01B0a
+      c\xF3 l\u1EA5y m\u1ED9t qu\u1EA3."
+    guide: "Tr\u1ED3ng 3 c\xE2y \u0103n qu\u1EA3 (kh\u1EBF, b\u01B0\u1EDFi, chu\u1ED1i
+      ho\u1EB7c m\xEDt) k\u1EC1 Nh\xE0 v\u01B0\u1EDDn c\xE2y tr\xE1i."
+    actions: 02000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 85
+    rare: 0
+  - id: HELP_29
+    level: 8
+    title: "\u0110\xE1m c\u01B0\u1EDBi"
+    character: "ch\xFA r\u1EC3"
+    request: "H\xF4m nay t\xF4i r\u01B0\u1EDBc d\xE2u! Nh\xE0 c\xF4 \u1EA5y l\xE0
+      nh\xE0 ng\xF3i t\u01B0\u1EDDng hoa \u0111\u1EA7u x\xF3m."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng t\u1EEB nh\xE0 ch\xFA r\u1EC3 t\u1EDBi nh\xE0
+      c\xF4 d\xE2u. \u0110o\xE0n r\u01B0\u1EDBc s\u1EBD \u0111i theo \u0111\u01B0\u1EDDng
+      b\u1EA1n v\u1EBD."
+    actions: 00000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 165
+    rare: 1
+  - id: HELP_30
+    level: 8
+    title: "Ba l\xE1 th\u01B0"
+    character: "b\xE1c \u0111\u01B0a th\u01B0"
+    request: "Th\u01B0 h\xF4m nay to\xE0n g\u1EEDi nh\xE0 to, m\xE0 t\xF4i m\u1EDBi
+      chuy\u1EC3n v\u1EC1 l\xE0ng."
+    guide: "Ch\u1EA1m \u0111\xFAng 3 c\xF4ng tr\xECnh theo m\xF4 t\u1EA3 tr\xEAn
+      th\u01B0 (v\xED d\u1EE5: Ph\u1EE7 ao sen, Nh\xE0 c\u1ED5 b\u1EC3 c\u1EA1n,
+      H\xE0ng x\xE9n). Sai qu\xE1 3 l\u1EA7n th\xEC b\xE1c t\u1EF1 ch\u1EC9."
+    actions: 01000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 165
+    rare: 0
+  - id: HELP_31
+    level: 8
+    title: "Xem \u0110\xECnh"
+    character: "kh\xE1ch ph\u01B0\u01A1ng xa"
+    request: "Nghe ti\u1EBFng \u0110\xECnh l\xE0ng m\xECnh \u0111\u1EB9p nh\u1EA5t
+      v\xF9ng, cho t\xF4i v\xE0o xem v\u1EDBi."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng t\u1EEB C\u1ED5ng l\xE0ng t\u1EDBi \u0110\xECnh
+      l\xE0ng."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 125
+    rare: 0
+  - id: HELP_32
+    level: 8
+    title: "S\xE2n \u0111\xECnh"
+    character: "l\u0169 tr\u1EBB"
+    request: "S\xE2n \u0111\xECnh \u0111\u1EA5t b\u1EE5i, ch\u01A1i \xF4 \u0103n
+      quan v\u1EC1 b\u1ECB m\u1EB9 m\u1EAFng."
+    guide: "L\xE1t 8 \xF4 g\u1EA1ch k\u1EC1 \u0110\xECnh l\xE0ng."
+    actions: 04000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 125
+    rare: 0
+  - id: HELP_33
+    level: 9
+    title: "Th\u0103m l\xE0ng"
+    character: "tr\u01B0\u1EDFng x\xF3m"
+    request: "T\xF4i mu\u1ED1n \u0111i m\u1ED9t v\xF2ng xem l\xE0ng m\xECnh \u0111\u1ED5i
+      thay th\u1EBF n\xE0o."
+    guide: "V\u1EBD m\u1ED9t \u0111\u01B0\u1EDDng li\u1EC1n m\u1EA1ch \u0111i qua
+      C\u1ED5ng l\xE0ng, Ao l\xE0ng v\xE0 Gi\u1EBFng l\xE0ng."
+    actions: 00000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 195
+    rare: 0
+  - id: HELP_34
+    level: 9
+    title: "Ba con v\u1ECBt l\u1EA1c"
+    character: "\u0111\xE0n v\u1ECBt"
+    request: "Qu\u1EA1c! Qu\u1EA1c! Qu\u1EA1c! (c\u1EA3 ba c\xF9ng l\u1EA1c m\u1ED9t
+      l\xFAc)"
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng cho 3 con v\u1ECBt v\u1EC1 Ao l\xE0ng, m\u1ED7i
+      con m\u1ED9t \u0111\u01B0\u1EDDng."
+    actions: 00000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 195
+    rare: 0
+  - id: HELP_35
+    level: 9
+    title: "B\xF2 \u0103n v\u1EE5ng"
+    character: "ch\u1ECB b\xE1n rau"
+    request: "B\xF2 nh\xE0 ai v\xE0o \u0103n h\u1EBFt rau c\u1EE7a t\xF4i r\u1ED3i!
+      H\xECnh nh\u01B0 nh\xE0 n\xF3 c\xF3 gi\xE0n b\u1EA7u."
+    guide: "Ch\u1EA1m \u0111\xFAng nh\xE0 ch\u1EE7 b\xF2, r\u1ED3i v\u1EBD \u0111\u01B0\u1EDDng
+      d\u1EABn b\xF2 v\u1EC1 \u0111\xF3."
+    actions: 0100000000000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 145
+    rare: 0
+  - id: HELP_36
+    level: 9
+    title: "Hoa qu\u1EA3 ch\xEDn"
+    character: "ch\u1ECB b\xE1n hoa qu\u1EA3"
+    request: "Hoa qu\u1EA3 ch\xEDn c\u1EA3 r\u1ED3i, kh\xF4ng b\xE1n nhanh l\xE0
+      h\u1ECFng m\u1EA5t!"
+    guide: "Thu ti\u1EC1n 5 c\xF4ng tr\xECnh th\u01B0\u01A1ng m\u1EA1i trong 10 gi\xE2y.
+      L\u1EDDi nh\u1EDD ch\u1EC9 xu\u1EA5t hi\u1EC7n khi l\xE0ng c\xF3 \xEDt nh\u1EA5t
+      5 c\xF4ng tr\xECnh th\u01B0\u01A1ng m\u1EA1i \u0111ang c\xF3 ti\u1EC1n ch\u1EDD
+      thu."
+    actions: 08000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 145
+    rare: 0
+  - id: HELP_37
+    level: 9
+    title: "T\xECm con"
+    character: "b\xE0 m\u1EB9"
+    request: "Th\u1EB1ng cu nh\xE0 t\xF4i \u0111i ch\u01A1i t\u1EEB tr\u01B0a \u0111\u1EBFn
+      gi\u1EDD ch\u01B0a v\u1EC1\u2026"
+    guide: "T\xECm \u0111\u1EE9a tr\u1EBB \u0111ang n\u1EA5p trong l\xE0ng (kh\xF4ng
+      gi\u1EDBi h\u1EA1n th\u1EDDi gian), r\u1ED3i v\u1EBD \u0111\u01B0\u1EDDng \u0111\u01B0a
+      b\xE9 v\u1EC1 nh\xE0."
+    actions: 0500000000000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 195
+    rare: 0
+  - id: HELP_38
+    level: 9
+    title: "Ng\u1EAFm su\u1ED1i"
+    character: "\xF4ng c\u1EE5"
+    request: "Gi\xE0 r\u1ED3i, ch\u1EC9 th\xEDch ng\u1ED3i b\xEAn su\u1ED1i nghe
+      n\u01B0\u1EDBc ch\u1EA3y."
+    guide: "Tr\u1ED3ng 2 c\xE2y v\xE0 l\xE1t 2 \xF4 g\u1EA1ch k\u1EC1 c\xF9ng m\u1ED9t
+      \u0111o\u1EA1n su\u1ED1i. C\xE2y ch\u1EC9 tr\u1ED3ng \u0111\u01B0\u1EE3c tr\xEAn
+      n\u1EC1n \u0111\u1EA5t ho\u1EB7c n\u1EC1n r\u01A1m."
+    actions: 0200000004000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 145
+    rare: 0
+  - id: HELP_39
+    level: 9
+    title: "Sau c\u01A1n b\xE3o"
+    character: "tr\u01B0\u1EDFng x\xF3m"
+    request: "B\xE3o qua, hai nh\xE0 trong x\xF3m d\u1ED9t n\xE1t c\u1EA3 r\u1ED3i."
+    guide: "N\xE2ng c\u1EA5p l\u1EA7n l\u01B0\u1EE3t 2 nh\xE0 d\xE2n c\u01B0 \u0111\u01B0\u1EE3c
+      ch\u1EC9 \u0111\u1ECBnh, m\u1ED7i nh\xE0 l\xEAn 1 c\u1EA5p, m\u1ED7i nh\xE0
+      gi\u1EA3m 20% gi\xE1. S\u1EEDa xong nh\xE0 th\u1EE9 nh\u1EA5t th\xEC m\u1EDBi
+      t\u1EA3 v\xE0 ch\u1EC9 t\u1EDBi nh\xE0 th\u1EE9 hai."
+    actions: 07000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 195
+    rare: 0
+  - id: HELP_40
+    level: 9
+    title: "\u0110i ch\u1EE3 l\xE0ng"
+    character: "th\u01B0\u01A1ng l\xE1i"
+    request: "T\xF4i c\u1EA7n mua qu\u1EA1t, chum v\xE0 v\u1EA3i. D\u1EABn t\xF4i
+      \u0111i m\u1ED9t v\xF2ng ch\u1EE3."
+    guide: "V\u1EBD m\u1ED9t \u0111\u01B0\u1EDDng li\u1EC1n m\u1EA1ch \u0111i qua
+      S\u1EA1p qu\u1EA1t, Chum v\xE0 H\xE0ng v\u1EA3i."
+    actions: 00000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 195
+    rare: 0
+  - id: HELP_41
+    level: 10
+    title: "C\xE2y che n\u1EAFng"
+    character: "b\xE0 h\xE0ng x\xF3m"
+    request: "C\xE2y nh\xE0 b\xEAn che h\u1EBFt n\u1EAFng s\xE2n ph\u01A1i c\u1EE7a
+      t\xF4i r\u1ED3i!"
+    guide: "Di chuy\u1EC3n 1 c\xE2y \u0111ang k\u1EC1 nh\xE0 b\xE0 sang ch\u1ED7
+      kh\xE1c."
+    actions: 09000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 115
+    rare: 0
+  - id: HELP_42
+    level: 10
+    title: "M\xE8o th\xE8m c\xE1"
+    character: "con m\xE8o"
+    request: "Meo\u2026 (n\xF3 c\u1EE9 nh\xECn m\xE3i v\u1EC1 ph\xEDa ao)."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng cho m\xE8o t\u1EDBi Ao l\xE0ng."
+    actions: 00000000
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 115
+    rare: 0
+  - id: HELP_43
+    level: 10
+    title: "Chu\u1EA9n b\u1ECB h\u1ED9i"
+    character: "tr\u01B0\u1EDFng x\xF3m"
+    request: "L\xE0ng s\u1EAFp v\xE0o h\u1ED9i, \u0111\u01B0\u1EDDng v\xE0o \u0110\xECnh
+      ph\u1EA3i c\xF3 c\xE2y hai b\xEAn."
+    guide: "Tr\u1ED3ng 6 c\xE2y k\u1EC1 con \u0111\u01B0\u1EDDng t\u1EEB C\u1ED5ng
+      l\xE0ng t\u1EDBi \u0110\xECnh l\xE0ng."
+    actions: 02000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 225
+    rare: 0
+  - id: HELP_44
+    level: 10
+    title: "G\xE0 tr\u1ED1ng s\u1ED5ng chu\u1ED3ng"
+    character: "b\xE0 nu\xF4i g\xE0"
+    request: "S\xE1ng nay qu\xEAn c\xE0i chu\u1ED3ng, 5 con g\xE0 tr\u1ED1ng nh\xE0
+      t\xF4i ch\u1EA1y \u0111i tr\u1ED1n kh\u1EAFp l\xE0ng r\u1ED3i! Ch\xE1u t\xECm
+      gi\xFAp t\xF4i v\u1EDBi."
+    guide: "T\xECm v\xE0 ch\u1EA1m 5 con g\xE0 tr\u1ED1ng n\u1EA5p quanh l\xE0ng
+      trong 45 gi\xE2y."
+    actions: 05000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 170
+    rare: 0
+  - id: HELP_45
+    level: 10
+    title: "Mu\u1ED9n h\u1ECDc"
+    character: "c\u1EADu h\u1ECDc tr\xF2"
+    request: "Ch\u1EBFt, em s\u1EAFp mu\u1ED9n bu\u1ED5i h\u1ECDc \u1EDF s\xE2n \u0110\xECnh
+      r\u1ED3i!"
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng t\u1EDBi \u0110\xECnh l\xE0ng trong 15 gi\xE2y."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 170
+    rare: 0
+  - id: HELP_46
+    level: 10
+    title: "T\u1EAFm tr\xE2u"
+    character: "hai con tr\xE2u"
+    request: "N\xF3ng qu\xE1, cho hai anh em t\xF4i ra su\u1ED1i \u0111\u1EB1m m\xECnh."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng cho 2 con tr\xE2u t\u1EDBi 2 \xF4 k\u1EC1
+      su\u1ED1i kh\xE1c nhau (v\u1EBD xu\u1ED1ng su\u1ED1i \u0111\u01B0\u1EE3c)."
+    actions: 00000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 225
+    rare: 0
+  - id: HELP_47
+    level: 10
+    title: "V\u1EC1 nh\xE0 m\u1EB9 \u0111\u1EBB"
+    character: "c\xF4 d\xE2u"
+    request: "L\u1EA5y ch\u1ED3ng xa, l\xE2u r\u1ED3i ch\u01B0a v\u1EC1 th\u0103m
+      m\u1EB9. Gh\xE9 ch\u1EE3 mua \xEDt hoa qu\u1EA3 \u0111\xE3."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng t\u1EEB nh\xE0 c\xF4 d\xE2u, \u0111i qua
+      S\u1EA1p hoa qu\u1EA3, t\u1EDBi nh\xE0 m\u1EB9 \u0111\u1EBB."
+    actions: 00000000
+    difficulty: 1
+    happiness: 10
+    xpAtUnlock: 170
+    rare: 0
+  - id: HELP_48
+    level: 10
+    title: "Quan v\u1EC1 l\xE0ng"
+    character: "quan huy\u1EC7n"
+    request: "Ta v\u1EC1 xem l\xE0ng, \u0111\u01B0\u1EDDng \u0111i l\u1ED1i l\u1EA1i
+      ph\u1EA3i cho t\u01B0\u01A1m t\u1EA5t."
+    guide: "V\u1EBD m\u1ED9t \u0111\u01B0\u1EDDng g\u1EA1ch li\u1EC1n m\u1EA1ch qua
+      C\u1ED5ng l\xE0ng, \u0110\xECnh l\xE0ng, Mi\u1EBFu v\xE0 Gi\u1EBFng l\xE0ng."
+    actions: 00000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 225
+    rare: 1
+  - id: HELP_49
+    level: 10
+    title: "M\u1EEBng th\u1ECD"
+    character: "c\u1EE5 cao tu\u1ED5i"
+    request: "N\u0103m nay t\xF4i tr\xF2n t\xE1m m\u01B0\u01A1i. Con ch\xE1u \u1EDF
+      m\u1EA5y nh\xE0 trong l\xE0ng v\u1EC1 \u0111\xF4ng \u0111\u1EE7 th\xEC vui
+      bi\u1EBFt m\u1EA5y."
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng cho 4 ng\u01B0\u1EDDi con ch\xE1u t\u1EEB
+      4 nh\xE0 kh\xE1c nhau v\u1EC1 Ph\u1EE7 ao sen. Thanh nhi\u1EC7m v\u1EE5 \u0111\u1EBFm
+      s\u1ED1 ng\u01B0\u1EDDi \u0111\xE3 v\u1EC1 t\u1EDBi nh\xE0 (x/4)."
+    actions: 00000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 225
+    rare: 1
+  - id: HELP_50
+    level: 10
+    title: "M\u01B0a gi\xF4ng"
+    character: "c\u1EA3 l\xE0ng"
+    request: "M\u01B0a to qu\xE1, tr\xE2u, g\xE0, v\u1ECBt ch\u1EA1y t\xE1n lo\u1EA1n
+      h\u1EBFt r\u1ED3i!"
+    guide: "V\u1EBD \u0111\u01B0\u1EDDng \u0111\u01B0a tr\xE2u v\u1EC1 Nh\xE0 ng\xF3i
+      chu\u1ED3ng tr\xE2u, g\xE0 v\u1EC1 Nh\xE0 tranh chu\u1ED3ng g\xE0, v\u1ECBt
+      v\u1EC1 Ao l\xE0ng."
+    actions: 00000000
+    difficulty: 2
+    happiness: 15
+    xpAtUnlock: 225
+    rare: 1
+  - id: "HELP_10, HELP_30: thanh nhi\u1EC7m v\u1EE5 ch\u1EC9 hi\u1EC7n l\xE1 th\u01B0
+      \u0111ang t\xECm. HELP_11: s\u1EA1p n\xE0o c\u0169ng \u0111\u01B0\u1EE3c."
+    level: 10
+    title: 
+    character: 
+    request: 
+    guide: 
+    actions: 
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 0
+    rare: 0
+  - id: "HELP_36 ch\u1EC9 sinh khi c\xF3 \xEDt nh\u1EA5t 5 c\xF4ng tr\xECnh th\u01B0\u01A1ng
+      m\u1EA1i c\xF3 ti\u1EC1n ch\u1EDD thu. HELP_39: 2 nh\xE0 kh\xE1c nhau, m\u1ED7i
+      nh\xE0 t\xEDnh 1 l\u1EA7n. HELP_44: 5 con g\xE0 tr\u1ED1ng thay cho tr\u1EE9ng."
+    level: 10
+    title: 
+    character: 
+    request: 
+    guide: 
+    actions: 
+    difficulty: 0
+    happiness: 5
+    xpAtUnlock: 0
+    rare: 0
+  unlockLevel: 3
+  firstQuest: HELP_04
+  batchSize: 3
+  maxPendingBatches: 2
+  batchA: 12
+  minBatchMinutes: 5
+  maxBatchMinutes: 60
+  xpSlots: 010000000400000008000000
+  levelHours:
+  - 0.105
+  - 0.13
+  - 0.1125
+  - 1.1854
+  - 1.6188
+  - 2.3977
+  - 4.0003
+  - 6.1402
+  - 7.0453
+  - 8.657
+  - 8.148
+  - 9.2006
+  - 9.5312
+  - 9.9731
+  - 10.4718
+  - 10.8407
+  - 11.2736
+  - 11.4415
+  - 11.8133
+  - 12.548
+  - 12.7123
+  - 12.8144
+  - 12.8647
+  - 13.0593
+  - 13.0179
+  - 13.1114
+  - 13.1601
+  - 13.3153
+  - 13.1484
+  - 12.9701
+  - 12.7828
+  - 13.1594
+  - 12.928
+  - 13.0044
+  - 13.9162
+  - 14.3721
+  - 14.8279
+  - 15.7397
+  - 16.1956
+  - 17.1074
+  - 17.5632
+  - 18.475
+  - 18.9309
+  - 19.8426
+  - 20.2985
+  - 21.2103
+  - 21.6662
+  - 22.5779
+  - 23.4897
+  refillSeconds: 3
+  noRepeatSpawns: 3
+  rareChance: 0.05
+  xpFactor:
+  - 0.05
+  - 0.075
+  - 0.1
+  sadAfterHours: 2
+  sadDrainPerHour: 2
+  happinessCap: 50
+  happinessMin: -50
+  penaltyBelow: -30
+  minRoadCellsForDraw: 5
+  upgradeDiscount: 0.8
+  longPathRatio: 1.5

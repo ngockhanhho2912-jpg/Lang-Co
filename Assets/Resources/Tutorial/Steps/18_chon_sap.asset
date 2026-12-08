@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46ca61613b87e5c4e9b45976596bb773, type: 3}
+  m_Name: 18_chon_sap
+  m_EditorClassIdentifier: 
+  id: chon_sap
+  text: "Ch\u1ECDn S\u1EA1p rau t\u01B0\u01A1i."
+  dialog: 0
+  target: 11
+  param: sap_rau_tuoi
+  amount: 0
+  done: 4
+  blockInput: 1
+  noDim: 0
+  action: 0
+  skip: 1
+  skipId: 
+  needs: 1
+  rewindTo: mo_shop_sap
+  checkpoint: 0

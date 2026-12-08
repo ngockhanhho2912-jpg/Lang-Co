@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 44c8826414108f24996a791ae9792a36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8419789401095993594
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_0"
+  - first:
+      213: 2204800794342595552
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_1"
+  - first:
+      213: 8316768808109368906
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_2"
+  - first:
+      213: -4280070754256849212
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_3"
+  - first:
+      213: -7506704980096585617
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_4"
+  - first:
+      213: 4393601694280810301
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_5"
+  - first:
+      213: -8206889186086369175
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_6"
+  - first:
+      213: -3866902001856789720
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_7"
+  - first:
+      213: -4437242804802080072
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_8"
+  - first:
+      213: -8438209671291657104
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_9"
+  - first:
+      213: 87538484700722362
+    second: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_10"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_0"
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 52
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8fcefa9d919d470800000000000000
+      internalID: 8419789401095993594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_1"
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 52
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb1a4314a6099e10800000000000000
+      internalID: 2204800794342595552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_2"
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 51
+        width: 62
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a466866ba291b6370800000000000000
+      internalID: 8316768808109368906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_3"
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 120
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c67bf663522a94c0800000000000000
+      internalID: -4280070754256849212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_4"
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 52
+        width: 64
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60ffa3c793d2d790800000000000000
+      internalID: -7506704980096585617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_5"
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 52
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f7920767539fc30800000000000000
+      internalID: 4393601694280810301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_6"
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 51
+        width: 43
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968c35864c54b1e80800000000000000
+      internalID: -8206889186086369175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_7"
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 120
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8234416fd11065ac0800000000000000
+      internalID: -3866902001856789720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_8"
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 51
+        width: 57
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b23d95bd2fbb62c0800000000000000
+      internalID: -4437242804802080072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_9"
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 52
+        width: 64
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0742562f20575ea80800000000000000
+      internalID: -8438209671291657104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_10"
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 52
+        width: 24
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab433ccb9cff63100800000000000000
+      internalID: 87538484700722362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_0": 8419789401095993594
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_1": 2204800794342595552
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_10": 87538484700722362
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_2": 8316768808109368906
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_3": -4280070754256849212
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_4": -7506704980096585617
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_5": 4393601694280810301
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_6": -8206889186086369175
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_7": -3866902001856789720
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_8": -4437242804802080072
+      "93 \xB7 Ti\xEAu \u0111\u1EC1 Level-1_9": -8438209671291657104
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

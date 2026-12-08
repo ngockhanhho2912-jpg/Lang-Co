@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: meo_het_luot
+  m_EditorClassIdentifier: Assembly-CSharp:LangCo.Tutorial:TutorialTip
+  id: meo_het_luot
+  text: "B\u1EA1n \u0111\xE3 d\xF9ng h\u1EBFt l\u01B0\u1EE3t mua nh\xE0 b\u1EB1ng
+    xu \u1EDF c\u1EA5p n\xE0y. Nh\xE0 d\xE2n c\u01B0 gi\u1EDD t\xEDnh b\u1EB1ng n\xE9n
+    v\xE0ng, l\xEAn c\u1EA5p s\u1EBD c\xF3 l\u01B0\u1EE3t m\u1EDBi."
+  trigger: 5
+  param: 
+  amount: 0
+  target: 1
+  dialog: 0

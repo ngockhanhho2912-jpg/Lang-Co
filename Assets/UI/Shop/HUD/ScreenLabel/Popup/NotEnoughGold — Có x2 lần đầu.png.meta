@@ -1,0 +1,1625 @@
+fileFormatVersion: 2
+guid: 4f8438bbdbfbab645966c06805a3fb8e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4144186937350830235
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_0"
+  - first:
+      213: 3752468269502937519
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_1"
+  - first:
+      213: 8002277110982804703
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_2"
+  - first:
+      213: -4414811070971054885
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_3"
+  - first:
+      213: 1310863751729202824
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_4"
+  - first:
+      213: -2669887460228367023
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_5"
+  - first:
+      213: -712847291427967381
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_6"
+  - first:
+      213: -8246311453536746754
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_7"
+  - first:
+      213: 3617571888801184814
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_8"
+  - first:
+      213: 2359595908763447294
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_9"
+  - first:
+      213: -2643472526228359414
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_10"
+  - first:
+      213: -3190554917026050164
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_11"
+  - first:
+      213: -7932160925997972957
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_12"
+  - first:
+      213: -4555232210963114525
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_13"
+  - first:
+      213: 8871146581869379284
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_14"
+  - first:
+      213: -1646034043434903877
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_15"
+  - first:
+      213: -2937856811105106594
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_16"
+  - first:
+      213: -7366969090693359769
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_17"
+  - first:
+      213: -6473300932133972704
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_18"
+  - first:
+      213: -6967758401955086432
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_19"
+  - first:
+      213: 6866488595302794028
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_20"
+  - first:
+      213: 8621213768030058821
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_21"
+  - first:
+      213: -8666894099704570638
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_22"
+  - first:
+      213: 4175586505142487746
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_23"
+  - first:
+      213: -4621721656122343668
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_24"
+  - first:
+      213: -5429778140614402114
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_25"
+  - first:
+      213: -5908431763710184636
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_26"
+  - first:
+      213: -7100259682825663622
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_27"
+  - first:
+      213: -3921452283432385541
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_28"
+  - first:
+      213: -8933022824286379726
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_29"
+  - first:
+      213: 5944225211823906431
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_30"
+  - first:
+      213: -2412791440747430976
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_31"
+  - first:
+      213: 9066701682958526035
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_32"
+  - first:
+      213: -8536561511755069818
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_33"
+  - first:
+      213: 7642066048415380579
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_34"
+  - first:
+      213: -4760964597959099800
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_35"
+  - first:
+      213: -6359688544028012284
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_36"
+  - first:
+      213: -4474474873544419036
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_37"
+  - first:
+      213: -3963453942341001091
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_38"
+  - first:
+      213: 1234820354564206903
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_39"
+  - first:
+      213: -6739430605033141315
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_40"
+  - first:
+      213: -2700856485470246254
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_41"
+  - first:
+      213: 597799853111441123
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_42"
+  - first:
+      213: -8402971813568184427
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_43"
+  - first:
+      213: 3233172965404897814
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_44"
+  - first:
+      213: -4049894774001254290
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_45"
+  - first:
+      213: -5765393972289646736
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_46"
+  - first:
+      213: 6171019830135255213
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_47"
+  - first:
+      213: 8147722059036182776
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_48"
+  - first:
+      213: -9109800936964727606
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_49"
+  - first:
+      213: 1742694716647747912
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_50"
+  - first:
+      213: 5485457737661740996
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_51"
+  - first:
+      213: 9138320554362013728
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_52"
+  - first:
+      213: -7119456878277917835
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_53"
+  - first:
+      213: -4779500696073551130
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_54"
+  - first:
+      213: 858956165172205856
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_55"
+  - first:
+      213: -5511223533144437637
+    second: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_56"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_0"
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 82
+        width: 30
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567c364ffe3ec76c0800000000000000
+      internalID: -4144186937350830235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_1"
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 90
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9b5aa7202731430800000000000000
+      internalID: 3752468269502937519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_2"
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 90
+        width: 17
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd48e5272accd0f60800000000000000
+      internalID: 8002277110982804703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_3"
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 89
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4fe4cb8b07bb2c0800000000000000
+      internalID: -4414811070971054885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_4"
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 133
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88641ce03af113210800000000000000
+      internalID: 1310863751729202824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_5"
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 90
+        width: 17
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d71d62087a2fad0800000000000000
+      internalID: -2669887460228367023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_6"
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 133
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6e265f4a257b16f0800000000000000
+      internalID: -712847291427967381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_7"
+      rect:
+        serializedVersion: 2
+        x: 1315
+        y: 145
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef205b08c673f8d80800000000000000
+      internalID: -8246311453536746754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_8"
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 89
+        width: 48
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cfe655772343230800000000000000
+      internalID: 3617571888801184814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_9"
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 133
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff6f433af7feb020800000000000000
+      internalID: 2359595908763447294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_10"
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 145
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0777ac3ebf705bd0800000000000000
+      internalID: -2643472526228359414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_11"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 89
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f494e053fd8b3d0800000000000000
+      internalID: -3190554917026050164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_12"
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 89
+        width: 42
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32248a80aad4be190800000000000000
+      internalID: -7932160925997972957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_13"
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 89
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e55024507098c0c0800000000000000
+      internalID: -4555232210963114525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_14"
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 90
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4debeba90d4ac1b70800000000000000
+      internalID: 8871146581869379284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_15"
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6dcd032cc1829e0800000000000000
+      internalID: -1646034043434903877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_16"
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e554e15bbc2aa37d0800000000000000
+      internalID: -2937856811105106594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_17"
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76790f5d4a443c990800000000000000
+      internalID: -7366969090693359769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_18"
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02513f769173a26a0800000000000000
+      internalID: -6473300932133972704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_19"
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 90
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af39b276ac8d4f90800000000000000
+      internalID: -6967758401955086432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_20"
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c234b494ffaaa4f50800000000000000
+      internalID: 6866488595302794028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_21"
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 89
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5497320be34b4a770800000000000000
+      internalID: 8621213768030058821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_22"
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 90
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc1e294cb109b780800000000000000
+      internalID: -8666894099704570638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_23"
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2caceef9dc9a2f930800000000000000
+      internalID: 4175586505142487746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_24"
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ff81404a85cdfb0800000000000000
+      internalID: -4621721656122343668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_25"
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf5f7f9c8d85a4b0800000000000000
+      internalID: -5429778140614402114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_26"
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 75
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4437b687d98010ea0800000000000000
+      internalID: -5908431763710184636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_27"
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 89
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b0620ff6fc67d90800000000000000
+      internalID: -7100259682825663622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_28"
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf34e5acce33499c0800000000000000
+      internalID: -3921452283432385541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_29"
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 105
+        width: 60
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23124fb0217870480800000000000000
+      internalID: -8933022824286379726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_30"
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 89
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e5fa716512e7250800000000000000
+      internalID: 5944225211823906431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_31"
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb7529d7fa048ed0800000000000000
+      internalID: -2412791440747430976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_32"
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 90
+        width: 41
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356ed29a42563dd70800000000000000
+      internalID: 9066701682958526035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_33"
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 91
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6864190a88a088980800000000000000
+      internalID: -8536561511755069818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_34"
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3643fd5e4921e0a60800000000000000
+      internalID: 7642066048415380579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_35"
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86aff6e3ce7adedb0800000000000000
+      internalID: -4760964597959099800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_36"
+      rect:
+        serializedVersion: 2
+        x: 1442
+        y: 89
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401d61bd6f8ddb7a0800000000000000
+      internalID: -6359688544028012284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_37"
+      rect:
+        serializedVersion: 2
+        x: 1488
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42959fd2fc877e1c0800000000000000
+      internalID: -4474474873544419036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_38"
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 16
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70a42383abfef8c0800000000000000
+      internalID: -3963453942341001091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_39"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 43
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731b833f196f22110800000000000000
+      internalID: 1234820354564206903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_40"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 16
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb8a9e529bb872a0800000000000000
+      internalID: -6739430605033141315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_41"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 16
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a6c321651a48ad0800000000000000
+      internalID: -2700856485470246254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_42"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 16
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6fc739ccfcb4800800000000000000
+      internalID: 597799853111441123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_43"
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ff5aa08a5a26b80800000000000000
+      internalID: -8402971813568184427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_44"
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 16
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612fa549ea98edc20800000000000000
+      internalID: 3233172965404897814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_45"
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60c1f90922ebc7c0800000000000000
+      internalID: -4049894774001254290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_46"
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 16
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f4f738ab43dffa0800000000000000
+      internalID: -5765393972289646736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_47"
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da07a1d07ddd3a550800000000000000
+      internalID: 6171019830135255213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_48"
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 16
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f847715b06821170800000000000000
+      internalID: 8147722059036182776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_49"
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc52b9405c739180800000000000000
+      internalID: -9109800936964727606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_50"
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 16
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8413db19c9b4f2810800000000000000
+      internalID: 1742694716647747912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_51"
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7febbcfb2402c40800000000000000
+      internalID: 5485457737661740996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_52"
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 16
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02806669026d1de70800000000000000
+      internalID: 9138320554362013728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_53"
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 16
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573888090bb923d90800000000000000
+      internalID: -7119456878277917835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_54"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2cdc6907dcbadb0800000000000000
+      internalID: -4779500696073551130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_55"
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02998bec410abeb00800000000000000
+      internalID: 858956165172205856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_56"
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c072575633483b0800000000000000
+      internalID: -5511223533144437637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_0": -4144186937350830235
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_1": 3752468269502937519
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_10": -2643472526228359414
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_11": -3190554917026050164
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_12": -7932160925997972957
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_13": -4555232210963114525
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_14": 8871146581869379284
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_15": -1646034043434903877
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_16": -2937856811105106594
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_17": -7366969090693359769
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_18": -6473300932133972704
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_19": -6967758401955086432
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_2": 8002277110982804703
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_20": 6866488595302794028
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_21": 8621213768030058821
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_22": -8666894099704570638
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_23": 4175586505142487746
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_24": -4621721656122343668
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_25": -5429778140614402114
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_26": -5908431763710184636
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_27": -7100259682825663622
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_28": -3921452283432385541
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_29": -8933022824286379726
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_3": -4414811070971054885
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_30": 5944225211823906431
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_31": -2412791440747430976
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_32": 9066701682958526035
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_33": -8536561511755069818
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_34": 7642066048415380579
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_35": -4760964597959099800
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_36": -6359688544028012284
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_37": -4474474873544419036
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_38": -3963453942341001091
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_39": 1234820354564206903
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_4": 1310863751729202824
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_40": -6739430605033141315
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_41": -2700856485470246254
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_42": 597799853111441123
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_43": -8402971813568184427
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_44": 3233172965404897814
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_45": -4049894774001254290
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_46": -5765393972289646736
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_47": 6171019830135255213
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_48": 8147722059036182776
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_49": -9109800936964727606
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_5": -2669887460228367023
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_50": 1742694716647747912
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_51": 5485457737661740996
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_52": 9138320554362013728
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_53": -7119456878277917835
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_54": -4779500696073551130
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_55": 858956165172205856
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_56": -5511223533144437637
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_6": -712847291427967381
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_7": -8246311453536746754
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_8": 3617571888801184814
+      "NotEnoughGold \u2014 C\xF3 x2 l\u1EA7n \u0111\u1EA7u_9": 2359595908763447294
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

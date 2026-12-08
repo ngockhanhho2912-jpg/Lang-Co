@@ -1,0 +1,2275 @@
+fileFormatVersion: 2
+guid: 09a861c6b1a48ba43bee07691a41108d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5081423673818837663
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_0"
+  - first:
+      213: -1858292343085828009
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_1"
+  - first:
+      213: -3045799759234486376
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_2"
+  - first:
+      213: -4364746522354242481
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_3"
+  - first:
+      213: 1026351131724119759
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_4"
+  - first:
+      213: -3087574399618315482
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_5"
+  - first:
+      213: -1009870352778482395
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_6"
+  - first:
+      213: 2349784892618737456
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_7"
+  - first:
+      213: -9143417852481066177
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_8"
+  - first:
+      213: 5473260991380305046
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_9"
+  - first:
+      213: -5979844743609794891
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_10"
+  - first:
+      213: 2110513867022093299
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_11"
+  - first:
+      213: 4942408783078232328
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_12"
+  - first:
+      213: -5505105315656711870
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_13"
+  - first:
+      213: 3329076918417814612
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_14"
+  - first:
+      213: 7801260219086868479
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_15"
+  - first:
+      213: 4490375579828616741
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_16"
+  - first:
+      213: 2938400970059782652
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_17"
+  - first:
+      213: 7816393243576522326
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_18"
+  - first:
+      213: 5392473593354161417
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_19"
+  - first:
+      213: -393636672984896936
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_20"
+  - first:
+      213: 4798699877918805041
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_21"
+  - first:
+      213: -4472081618893967258
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_22"
+  - first:
+      213: 3833977868776955938
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_23"
+  - first:
+      213: -7165446485130116812
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_24"
+  - first:
+      213: -1007278507260136966
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_25"
+  - first:
+      213: -3858005543304232739
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_26"
+  - first:
+      213: -2848377222903245636
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_27"
+  - first:
+      213: 2726610193398843100
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_28"
+  - first:
+      213: -6431123319425234157
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_29"
+  - first:
+      213: 7001043861961056311
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_30"
+  - first:
+      213: 5885387653809206180
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_31"
+  - first:
+      213: 70540117088243110
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_32"
+  - first:
+      213: -5527726372870607819
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_33"
+  - first:
+      213: 8302935721873130009
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_34"
+  - first:
+      213: 2655042826560636224
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_35"
+  - first:
+      213: -9110310291909116966
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_36"
+  - first:
+      213: 5370608454918893668
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_37"
+  - first:
+      213: 3549763441069606172
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_38"
+  - first:
+      213: 1150668006079314176
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_39"
+  - first:
+      213: 2156007450224430048
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_40"
+  - first:
+      213: 8700177420347453939
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_41"
+  - first:
+      213: 9072707827552340255
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_42"
+  - first:
+      213: 2581310126881287550
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_43"
+  - first:
+      213: -678056368027208945
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_44"
+  - first:
+      213: -521851666801631782
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_45"
+  - first:
+      213: -7021370854819580193
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_46"
+  - first:
+      213: 1178850224436368870
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_47"
+  - first:
+      213: -7640031574099537268
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_48"
+  - first:
+      213: 4708120260644712437
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_49"
+  - first:
+      213: -7743686248816646725
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_50"
+  - first:
+      213: -3524699775860354530
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_51"
+  - first:
+      213: -8349826275564288336
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_52"
+  - first:
+      213: -7559550821302387025
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_53"
+  - first:
+      213: 1131538711600982514
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_54"
+  - first:
+      213: -1748043897535424109
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_55"
+  - first:
+      213: -4103464462561510859
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_56"
+  - first:
+      213: -6924006745262488737
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_57"
+  - first:
+      213: -8568970253870481001
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_58"
+  - first:
+      213: -7645115420941807399
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_59"
+  - first:
+      213: -3828578923286296699
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_60"
+  - first:
+      213: 4572818336810138825
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_61"
+  - first:
+      213: -6564252733044038744
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_62"
+  - first:
+      213: 7825946679669779100
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_63"
+  - first:
+      213: -4580071150731358924
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_64"
+  - first:
+      213: 313326769999848856
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_65"
+  - first:
+      213: -2075734529375794168
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_66"
+  - first:
+      213: -1845417966985254139
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_67"
+  - first:
+      213: -6717595083991725954
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_68"
+  - first:
+      213: 6056421495800214748
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_69"
+  - first:
+      213: 8025798951319227999
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_70"
+  - first:
+      213: -6500695718660521615
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_71"
+  - first:
+      213: -254396721727649077
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_72"
+  - first:
+      213: 6338029763130173155
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_73"
+  - first:
+      213: -4278986433586441041
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_74"
+  - first:
+      213: 3108483842375027867
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_75"
+  - first:
+      213: -1460572897542925247
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_76"
+  - first:
+      213: -8693962667388992166
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_77"
+  - first:
+      213: -3279984300412420888
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_78"
+  - first:
+      213: -6663891706257256633
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_79"
+  - first:
+      213: -1442588150716756450
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_80"
+  - first:
+      213: -1543050133722218037
+    second: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_81"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 49
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 90
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f927b37a8e7d48640800000000000000
+      internalID: 5081423673818837663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_1"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 89
+        width: 39
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7587a89a5f40636e0800000000000000
+      internalID: -1858292343085828009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_2"
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 90
+        width: 42
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fabdd91452bb5d0800000000000000
+      internalID: -3045799759234486376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_3"
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 89
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c2470d92e4d63c0800000000000000
+      internalID: -4364746522354242481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_4"
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce7c3d9ae45e3e00800000000000000
+      internalID: 1026351131724119759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_5"
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b0925317bb625d0800000000000000
+      internalID: -3087574399618315482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_6"
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52da071c3483cf1f0800000000000000
+      internalID: -1009870352778482395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_7"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 82
+        width: 30
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0378e1ff8ec1c9020800000000000000
+      internalID: 2349784892618737456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_8"
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 89
+        width: 41
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ba6e538ed0c1180800000000000000
+      internalID: -9143417852481066177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_9"
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694b9328fdde4fb40800000000000000
+      internalID: 5473260991380305046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_10"
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5beb62563e2530da0800000000000000
+      internalID: -5979844743609794891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_11"
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb43691e2d0a4d10800000000000000
+      internalID: 2110513867022093299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_12"
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 89
+        width: 42
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801162a2a96f69440800000000000000
+      internalID: 4942408783078232328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_13"
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 89
+        width: 46
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 241ca29f1efe993b0800000000000000
+      internalID: -5505105315656711870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_14"
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 76
+        width: 43
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454fe30b1d1433e20800000000000000
+      internalID: 3329076918417814612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_15"
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 90
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fff0f0f16d4a34c60800000000000000
+      internalID: 7801260219086868479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_16"
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 90
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ef5cf7cc4015e30800000000000000
+      internalID: 4490375579828616741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_17"
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 89
+        width: 40
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9931c2d1c47c820800000000000000
+      internalID: 2938400970059782652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_18"
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6565424fd38697c60800000000000000
+      internalID: 7816393243576522326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_19"
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 89
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d8c80a92ae5da40800000000000000
+      internalID: 5392473593354161417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_20"
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 133
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a2b201885898af0800000000000000
+      internalID: -393636672984896936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_21"
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c8f074d18689240800000000000000
+      internalID: 4798699877918805041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_22"
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 90
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66075433679ffe1c0800000000000000
+      internalID: -4472081618893967258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_23"
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 90
+        width: 41
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220e821fe86053530800000000000000
+      internalID: 3833977868776955938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_24"
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 89
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4318fbcc2683f8c90800000000000000
+      internalID: -7165446485130116812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_25"
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 133
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af1bfd0d88d6502f0800000000000000
+      internalID: -1007278507260136966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_26"
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 90
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd00dd1266c957ac0800000000000000
+      internalID: -3858005543304232739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_27"
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 75
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4d982d1088878d0800000000000000
+      internalID: -2848377222903245636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_28"
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 89
+        width: 47
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd64f72568dd6d520800000000000000
+      internalID: 2726610193398843100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_29"
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 89
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b8dee1a6f00c6a0800000000000000
+      internalID: -6431123319425234157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_30"
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 132
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7302e11ac44b82160800000000000000
+      internalID: 7001043861961056311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_31"
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 89
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a374c693e81da150800000000000000
+      internalID: 5885387653809206180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_32"
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 105
+        width: 60
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad857ddcdb9af000800000000000000
+      internalID: 70540117088243110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_33"
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 81
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c2d79a6229943b0800000000000000
+      internalID: -5527726372870607819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_34"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 16
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91246275c04f93370800000000000000
+      internalID: 8302935721873130009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_35"
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 16
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045889c326b98d420800000000000000
+      internalID: 2655042826560636224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_36"
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbfb29de0da19180800000000000000
+      internalID: -9110310291909116966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_37"
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 43
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460762f5feb388a40800000000000000
+      internalID: 5370608454918893668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_38"
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 16
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c154f9dca0b434130800000000000000
+      internalID: 3549763441069606172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_39"
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 16
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009b3cc747ef7ff00800000000000000
+      internalID: 1150668006079314176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_40"
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 16
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb09bb5a5dabed10800000000000000
+      internalID: 2156007450224430048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_41"
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 17
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f13faea44d3db870800000000000000
+      internalID: 8700177420347453939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_42"
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 16
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19c92c23bbb8ed70800000000000000
+      internalID: 9072707827552340255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_43"
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 11
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7da0ef42e7a2d320800000000000000
+      internalID: 2581310126881287550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_44"
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 16
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03fb06635f0796f0800000000000000
+      internalID: -678056368027208945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_45"
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 42
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addd7d68ca202c8f0800000000000000
+      internalID: -521851666801631782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_46"
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 48
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6b23a88641f8e90800000000000000
+      internalID: -7021370854819580193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_47"
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 16
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e55be6880e1c5010800000000000000
+      internalID: 1178850224436368870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_48"
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 11
+        width: 16
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82570113c729f590800000000000000
+      internalID: -7640031574099537268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_49"
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 16
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff2c8fae6a965140800000000000000
+      internalID: 4708120260644712437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_50"
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 16
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5e43f6266e88490800000000000000
+      internalID: -7743686248816646725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_51"
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 17
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12d1ff7a30c51fc0800000000000000
+      internalID: -3524699775860354530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_52"
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 16
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b684ccdd357f1c80800000000000000
+      internalID: -8349826275564288336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_53"
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 16
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae32ca8494171790800000000000000
+      internalID: -7559550821302387025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_54"
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 16
+        width: 8
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9649a867804bf00800000000000000
+      internalID: 1131538711600982514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_55"
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 16
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3999c933653bdb7e0800000000000000
+      internalID: -1748043897535424109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_56"
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 11
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53af498ffc09d07c0800000000000000
+      internalID: -4103464462561510859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_57"
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f538836dc8cf8ef90800000000000000
+      internalID: -6924006745262488737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_58"
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 16
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791492754f6e41980800000000000000
+      internalID: -8568970253870481001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_59"
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 34
+        width: 23
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d017ebb70817e590800000000000000
+      internalID: -7645115420941807399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_60"
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58709f201c72edac0800000000000000
+      internalID: -3828578923286296699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_61"
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 16
+        width: 7
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccf5fbac0ae57f30800000000000000
+      internalID: 4572818336810138825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_62"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 27
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3e50f0be617e4a0800000000000000
+      internalID: -6564252733044038744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_63"
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a6dd0aa095b9c60800000000000000
+      internalID: 7825946679669779100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_64"
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d84aefd815070c0800000000000000
+      internalID: -4580071150731358924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_65"
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 16
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89526788909295400800000000000000
+      internalID: 313326769999848856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_66"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c0b8871728133e0800000000000000
+      internalID: -2075734529375794168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_67"
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 7
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b68bfe222c366e0800000000000000
+      internalID: -1845417966985254139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_68"
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 16
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7843c9ccde46c2a0800000000000000
+      internalID: -6717595083991725954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_69"
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 16
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4363b134bbc0450800000000000000
+      internalID: 6056421495800214748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_70"
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 23
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ec51caf9d516f60800000000000000
+      internalID: 8025798951319227999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_71"
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 16
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1714650afa3e8c5a0800000000000000
+      internalID: -6500695718660521615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_72"
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 8
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca46698783387cf0800000000000000
+      internalID: -254396721727649077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_73"
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e62a3f3d7435f750800000000000000
+      internalID: 6338029763130173155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_74"
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 8
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa45d5b728cfd94c0800000000000000
+      internalID: -4278986433586441041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_75"
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c0ecec59d832b20800000000000000
+      internalID: 3108483842375027867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_76"
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 16
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144146920b00bbbe0800000000000000
+      internalID: -1460572897542925247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_77"
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5585cf3407d85780800000000000000
+      internalID: -8693962667388992166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_78"
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 16
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec3f0928a72b72d0800000000000000
+      internalID: -3279984300412420888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_79"
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 7
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f4ddaccc91583a0800000000000000
+      internalID: -6663891706257256633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_80"
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e075758b5eafbe0800000000000000
+      internalID: -1442588150716756450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_81"
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 24
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc14edc241cf59ae0800000000000000
+      internalID: -1543050133722218037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_0": 5081423673818837663
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_1": -1858292343085828009
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_10": -5979844743609794891
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_11": 2110513867022093299
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_12": 4942408783078232328
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_13": -5505105315656711870
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_14": 3329076918417814612
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_15": 7801260219086868479
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_16": 4490375579828616741
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_17": 2938400970059782652
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_18": 7816393243576522326
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_19": 5392473593354161417
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_2": -3045799759234486376
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_20": -393636672984896936
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_21": 4798699877918805041
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_22": -4472081618893967258
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_23": 3833977868776955938
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_24": -7165446485130116812
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_25": -1007278507260136966
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_26": -3858005543304232739
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_27": -2848377222903245636
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_28": 2726610193398843100
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_29": -6431123319425234157
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_3": -4364746522354242481
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_30": 7001043861961056311
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_31": 5885387653809206180
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_32": 70540117088243110
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_33": -5527726372870607819
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_34": 8302935721873130009
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_35": 2655042826560636224
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_36": -9110310291909116966
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_37": 5370608454918893668
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_38": 3549763441069606172
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_39": 1150668006079314176
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_4": 1026351131724119759
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_40": 2156007450224430048
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_41": 8700177420347453939
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_42": 9072707827552340255
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_43": 2581310126881287550
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_44": -678056368027208945
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_45": -521851666801631782
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_46": -7021370854819580193
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_47": 1178850224436368870
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_48": -7640031574099537268
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_49": 4708120260644712437
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_5": -3087574399618315482
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_50": -7743686248816646725
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_51": -3524699775860354530
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_52": -8349826275564288336
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_53": -7559550821302387025
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_54": 1131538711600982514
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_55": -1748043897535424109
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_56": -4103464462561510859
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_57": -6924006745262488737
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_58": -8568970253870481001
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_59": -7645115420941807399
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_6": -1009870352778482395
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_60": -3828578923286296699
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_61": 4572818336810138825
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_62": -6564252733044038744
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_63": 7825946679669779100
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_64": -4580071150731358924
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_65": 313326769999848856
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_66": -2075734529375794168
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_67": -1845417966985254139
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_68": -6717595083991725954
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_69": 6056421495800214748
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_7": 2349784892618737456
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_70": 8025798951319227999
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_71": -6500695718660521615
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_72": -254396721727649077
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_73": 6338029763130173155
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_74": -4278986433586441041
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_75": 3108483842375027867
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_76": -1460572897542925247
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_77": -8693962667388992166
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_78": -3279984300412420888
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_79": -6663891706257256633
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_8": -9143417852481066177
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_80": -1442588150716756450
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_81": -1543050133722218037
+      "SpeedUp \u2014 Tr\u1EA3 n\xE9n, kh\xF4ng \u0111\u1EE7_9": 5473260991380305046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
